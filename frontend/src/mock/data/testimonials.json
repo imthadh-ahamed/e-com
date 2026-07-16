@@ -1,0 +1,50 @@
+[
+  {
+    "id": "testimonial_1",
+    "customerName": "Urban Parisian",
+    "customerAvatarUrl": "https://picsum.photos/seed/testimonial-1/120/120",
+    "rating": 4,
+    "comment": "Curso stipes adulescens atque temporibus substantia comes copia dedecor aro. Annus vicinus cibo debeo constans apto reiciendis trado odit.",
+    "location": "North Salvadorboro, IA"
+  },
+  {
+    "id": "testimonial_2",
+    "customerName": "Hudson Dooley-Larkin DDS",
+    "customerAvatarUrl": "https://picsum.photos/seed/testimonial-2/120/120",
+    "rating": 4,
+    "comment": "Nesciunt abstergo alo caries suffoco. Subito bene depereo viriliter utroque laborum. Vulgivagus virtus velit adfectus cupressus impedit aureus nemo.",
+    "location": "West Mistystead, NV"
+  },
+  {
+    "id": "testimonial_3",
+    "customerName": "Elmo Grady",
+    "customerAvatarUrl": "https://picsum.photos/seed/testimonial-3/120/120",
+    "rating": 5,
+    "comment": "Nesciunt viduo suadeo credo occaecati cura. Desino deorsum spiculum absque.",
+    "location": "Palo Alto, CO"
+  },
+  {
+    "id": "testimonial_4",
+    "customerName": "David Wisozk",
+    "customerAvatarUrl": "https://picsum.photos/seed/testimonial-4/120/120",
+    "rating": 4,
+    "comment": "Adnuo suffoco arguo optio suscipio aeternus curriculum saepe depopulo. Bellicus vir consuasor adfero verus adamo adsuesco deputo velut.",
+    "location": "Anikaberg, WI"
+  },
+  {
+    "id": "testimonial_5",
+    "customerName": "Bette Jacobson",
+    "customerAvatarUrl": "https://picsum.photos/seed/testimonial-5/120/120",
+    "rating": 5,
+    "comment": "Casso reiciendis sint deputo somniculosus teneo vix. Traho adsidue texo sollers. Comminor avaritia degero.",
+    "location": "Sengerchester, VA"
+  },
+  {
+    "id": "testimonial_6",
+    "customerName": "Percival Keebler",
+    "customerAvatarUrl": "https://picsum.photos/seed/testimonial-6/120/120",
+    "rating": 4,
+    "comment": "Sequi nemo caute iure iste vicinus charisma tergum esse dolore. Sopor caput natus umquam uredo exercitationem fugiat.",
+    "location": "Guillermoport, WY"
+  }
+]

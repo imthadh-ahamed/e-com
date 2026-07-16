@@ -1,0 +1,62 @@
+[
+  {
+    "id": "offer_1",
+    "title": "42% off Electronics",
+    "description": "Save big across our electronics collection for a limited time.",
+    "imageUrl": "https://picsum.photos/seed/offer-electronics/800/500",
+    "discountPercent": 38,
+    "code": "XICYJU",
+    "categoryId": "cat_1",
+    "endsAt": "2026-07-17T05:10:31.307Z"
+  },
+  {
+    "id": "offer_2",
+    "title": "29% off Fashion",
+    "description": "Save big across our fashion collection for a limited time.",
+    "imageUrl": "https://picsum.photos/seed/offer-fashion/800/500",
+    "discountPercent": 19,
+    "code": "GEQMCW",
+    "categoryId": "cat_2",
+    "endsAt": "2026-07-24T19:31:47.948Z"
+  },
+  {
+    "id": "offer_3",
+    "title": "17% off Home & Living",
+    "description": "Save big across our home & living collection for a limited time.",
+    "imageUrl": "https://picsum.photos/seed/offer-home-living/800/500",
+    "discountPercent": 35,
+    "code": "LBGECO",
+    "categoryId": "cat_3",
+    "endsAt": "2026-07-26T17:51:28.758Z"
+  },
+  {
+    "id": "offer_4",
+    "title": "20% off Beauty & Personal Care",
+    "description": "Save big across our beauty & personal care collection for a limited time.",
+    "imageUrl": "https://picsum.photos/seed/offer-beauty-personal-care/800/500",
+    "discountPercent": 40,
+    "code": "NUYPSF",
+    "categoryId": "cat_4",
+    "endsAt": "2026-07-17T18:50:52.720Z"
+  },
+  {
+    "id": "offer_5",
+    "title": "35% off Sports & Outdoors",
+    "description": "Save big across our sports & outdoors collection for a limited time.",
+    "imageUrl": "https://picsum.photos/seed/offer-sports-outdoors/800/500",
+    "discountPercent": 41,
+    "code": "ZHOMRQ",
+    "categoryId": "cat_5",
+    "endsAt": "2026-07-18T20:45:17.046Z"
+  },
+  {
+    "id": "offer_6",
+    "title": "22% off Books & Stationery",
+    "description": "Save big across our books & stationery collection for a limited time.",
+    "imageUrl": "https://picsum.photos/seed/offer-books-stationery/800/500",
+    "discountPercent": 44,
+    "code": "UGGRSD",
+    "categoryId": "cat_6",
+    "endsAt": "2026-07-19T10:40:04.893Z"
+  }
+]

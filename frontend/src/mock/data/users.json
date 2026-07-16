@@ -1,0 +1,198 @@
+[
+  {
+    "id": "user_1",
+    "firstName": "Mitchell",
+    "lastName": "Bernier",
+    "email": "mitchell_bernier99@hotmail.com",
+    "avatarUrl": "https://picsum.photos/seed/user-1/200/200",
+    "role": "admin",
+    "isEmailVerified": true,
+    "addresses": [
+      {
+        "id": "addr_1_1",
+        "fullName": "Mitchell Bernier",
+        "phone": "(911) 667-6598",
+        "line1": "6510 Parker Track",
+        "city": "Riverton",
+        "state": "FL",
+        "postalCode": "05218-0469",
+        "country": "United States",
+        "isDefault": true,
+        "type": "shipping"
+      }
+    ],
+    "createdAt": "2026-06-05T07:19:25.178Z"
+  },
+  {
+    "id": "user_2",
+    "firstName": "Webster",
+    "lastName": "Schulist",
+    "email": "webster_schulist@yahoo.com",
+    "avatarUrl": "https://picsum.photos/seed/user-2/200/200",
+    "role": "customer",
+    "isEmailVerified": true,
+    "addresses": [
+      {
+        "id": "addr_2_1",
+        "fullName": "Webster Schulist",
+        "phone": "(873) 498-1453",
+        "line1": "30134 Rowan Close",
+        "city": "Bradentown",
+        "state": "NY",
+        "postalCode": "44832-4725",
+        "country": "United States",
+        "isDefault": true,
+        "type": "shipping"
+      }
+    ],
+    "createdAt": "2025-08-13T07:39:42.366Z"
+  },
+  {
+    "id": "user_3",
+    "firstName": "Mossie",
+    "lastName": "Miller",
+    "email": "mossie.miller64@hotmail.com",
+    "avatarUrl": "https://picsum.photos/seed/user-3/200/200",
+    "role": "customer",
+    "isEmailVerified": false,
+    "addresses": [
+      {
+        "id": "addr_3_1",
+        "fullName": "Mossie Miller",
+        "phone": "(241) 388-9151",
+        "line1": "6635 Cartwright Junctions",
+        "line2": "Suite 897",
+        "city": "South Donald",
+        "state": "WA",
+        "postalCode": "44227",
+        "country": "United States",
+        "isDefault": true,
+        "type": "shipping"
+      }
+    ],
+    "createdAt": "2024-09-17T17:18:32.117Z"
+  },
+  {
+    "id": "user_4",
+    "firstName": "Estevan",
+    "lastName": "Reichert",
+    "email": "estevan.reichert51@gmail.com",
+    "avatarUrl": "https://picsum.photos/seed/user-4/200/200",
+    "role": "customer",
+    "isEmailVerified": true,
+    "addresses": [
+      {
+        "id": "addr_4_1",
+        "fullName": "Estevan Reichert",
+        "phone": "(961) 299-7629",
+        "line1": "81146 Locust Street",
+        "line2": "Suite 847",
+        "city": "Ignacioview",
+        "state": "PA",
+        "postalCode": "37766-9269",
+        "country": "United States",
+        "isDefault": true,
+        "type": "shipping"
+      }
+    ],
+    "createdAt": "2026-02-05T03:47:43.402Z"
+  },
+  {
+    "id": "user_5",
+    "firstName": "Loma",
+    "lastName": "Feest",
+    "email": "loma.feest72@yahoo.com",
+    "avatarUrl": "https://picsum.photos/seed/user-5/200/200",
+    "role": "customer",
+    "isEmailVerified": true,
+    "addresses": [
+      {
+        "id": "addr_5_1",
+        "fullName": "Loma Feest",
+        "phone": "(484) 976-0731",
+        "line1": "8193 Rolfson Hills",
+        "city": "New Alisonstad",
+        "state": "MS",
+        "postalCode": "62471",
+        "country": "United States",
+        "isDefault": true,
+        "type": "shipping"
+      }
+    ],
+    "createdAt": "2025-10-12T12:23:48.572Z"
+  },
+  {
+    "id": "user_6",
+    "firstName": "Micheal",
+    "lastName": "Walter",
+    "email": "micheal.walter@gmail.com",
+    "avatarUrl": "https://picsum.photos/seed/user-6/200/200",
+    "role": "customer",
+    "isEmailVerified": true,
+    "addresses": [
+      {
+        "id": "addr_6_1",
+        "fullName": "Micheal Walter",
+        "phone": "(977) 429-2200",
+        "line1": "4872 Monique Court",
+        "line2": "Apt. 559",
+        "city": "Kearny",
+        "state": "MD",
+        "postalCode": "77686",
+        "country": "United States",
+        "isDefault": true,
+        "type": "shipping"
+      }
+    ],
+    "createdAt": "2025-11-20T08:14:26.337Z"
+  },
+  {
+    "id": "user_7",
+    "firstName": "Wilma",
+    "lastName": "Braun",
+    "email": "wilma.braun24@yahoo.com",
+    "avatarUrl": "https://picsum.photos/seed/user-7/200/200",
+    "role": "customer",
+    "isEmailVerified": true,
+    "addresses": [
+      {
+        "id": "addr_7_1",
+        "fullName": "Wilma Braun",
+        "phone": "(528) 455-3340",
+        "line1": "244 Green Lane",
+        "city": "East Sara",
+        "state": "WA",
+        "postalCode": "34268-7159",
+        "country": "United States",
+        "isDefault": true,
+        "type": "shipping"
+      }
+    ],
+    "createdAt": "2026-01-17T20:55:40.605Z"
+  },
+  {
+    "id": "user_8",
+    "firstName": "Kaylie",
+    "lastName": "Lehner",
+    "email": "kaylie.lehner@hotmail.com",
+    "avatarUrl": "https://picsum.photos/seed/user-8/200/200",
+    "role": "customer",
+    "isEmailVerified": false,
+    "addresses": [
+      {
+        "id": "addr_8_1",
+        "fullName": "Kaylie Lehner",
+        "phone": "(707) 838-1446",
+        "line1": "59929 Casandra Roads",
+        "line2": "Suite 322",
+        "city": "Sallieland",
+        "state": "SD",
+        "postalCode": "27322-9984",
+        "country": "United States",
+        "isDefault": true,
+        "type": "shipping"
+      }
+    ],
+    "createdAt": "2025-09-27T03:16:22.812Z"
+  }
+]

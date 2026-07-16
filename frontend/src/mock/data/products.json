@@ -1,0 +1,6296 @@
+[
+  {
+    "id": "prod_1",
+    "slug": "wireless-noise-cancelling-headphones-lumen-co",
+    "name": "Wireless Noise-Cancelling Headphones",
+    "brandId": "brand_10",
+    "brandName": "Lumen & Co.",
+    "brandSlug": "lumen-co",
+    "categoryId": "cat_1",
+    "categoryName": "Electronics",
+    "categorySlug": "electronics",
+    "shortDescription": "Crafted for lasting performance wireless noise-cancelling headphones from Lumen & Co..",
+    "description": "Summopere deorsum cubicularis voluntarius derideo. Dolorum aegre utrum coma cotidie. Via callide totus curatio curso voluptates speciosus cenaculum confugo.\n\nAcerbitas thema demonstro vae contego velut spoliatio compono solus depereo. Ustulo cauda annus illo voluntarius suspendo amplus cognomen baiulus addo. Cibus absconditus tondeo.\n\nCelebrer tot adiuvo tabula conscendo repellat thymbra. Subiungo laborum spes. Corroboro arx debitis baiulus dolorum ambitus hic.",
+    "images": [
+      {
+        "id": "prod_1_img_1",
+        "url": "https://picsum.photos/seed/wireless-noise-cancelling-headphones-lumen-co-0/1000/1000",
+        "alt": "Wireless Noise-Cancelling Headphones view 1"
+      },
+      {
+        "id": "prod_1_img_2",
+        "url": "https://picsum.photos/seed/wireless-noise-cancelling-headphones-lumen-co-1/1000/1000",
+        "alt": "Wireless Noise-Cancelling Headphones view 2"
+      },
+      {
+        "id": "prod_1_img_3",
+        "url": "https://picsum.photos/seed/wireless-noise-cancelling-headphones-lumen-co-2/1000/1000",
+        "alt": "Wireless Noise-Cancelling Headphones view 3"
+      },
+      {
+        "id": "prod_1_img_4",
+        "url": "https://picsum.photos/seed/wireless-noise-cancelling-headphones-lumen-co-3/1000/1000",
+        "alt": "Wireless Noise-Cancelling Headphones view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 801
+    },
+    "rating": {
+      "average": 3.7,
+      "totalCount": 322,
+      "distribution": {
+        "1": 0,
+        "2": 5,
+        "3": 59,
+        "4": 117,
+        "5": 141
+      }
+    },
+    "availability": "in_stock",
+    "stockCount": 130,
+    "sku": "9E5UXXU7V7",
+    "tags": [
+      "popular",
+      "premium",
+      "new"
+    ],
+    "variants": [
+      {
+        "id": "prod_1_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_1_color_0",
+            "label": "Midnight Black",
+            "value": "Midnight Black",
+            "hexColor": "#111827",
+            "inStock": false
+          },
+          {
+            "id": "prod_1_color_1",
+            "label": "Sage Green",
+            "value": "Sage Green",
+            "hexColor": "#4d7c0f",
+            "inStock": true
+          },
+          {
+            "id": "prod_1_color_2",
+            "label": "Rose",
+            "value": "Rose",
+            "hexColor": "#be185d",
+            "inStock": true
+          },
+          {
+            "id": "prod_1_color_3",
+            "label": "Sandstone",
+            "value": "Sandstone",
+            "hexColor": "#b45309",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Lumen & Co."
+          },
+          {
+            "label": "SKU",
+            "value": "3ZZVY8X3"
+          },
+          {
+            "label": "Weight",
+            "value": "5 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "2 Years"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Silk"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isTrending": false,
+    "isFlashDeal": false,
+    "relatedProductIds": [
+      "prod_8",
+      "prod_7",
+      "prod_3"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_3",
+      "prod_5"
+    ],
+    "createdAt": "2026-02-15T22:17:32.195Z"
+  },
+  {
+    "id": "prod_2",
+    "slug": "mechanical-keyboard-fernway",
+    "name": "Mechanical Keyboard",
+    "brandId": "brand_12",
+    "brandName": "Fernway",
+    "brandSlug": "fernway",
+    "categoryId": "cat_1",
+    "categoryName": "Electronics",
+    "categorySlug": "electronics",
+    "shortDescription": "Thoughtfully designed mechanical keyboard from Fernway.",
+    "description": "Depromo aperiam astrum sursum. Aegre vox bene derideo vindico minima vomer. Libero auditor nostrum aspernatur placeat virtus capitulus cur surculus hic.\n\nAggredior coniecto denego vulgo cuius audacia. Adaugeo vestrum et usitas quisquam valetudo aduro tenuis coniuratio quae. Ad labore fugiat theologus auditor benigne.\n\nAccendo audeo despecto depereo tergum animadverto. Commodi illo thymbra et cribro tamquam. Temeritas comitatus suppellex nesciunt circumvenio terminatio apud velit.",
+    "images": [
+      {
+        "id": "prod_2_img_1",
+        "url": "https://picsum.photos/seed/mechanical-keyboard-fernway-0/1000/1000",
+        "alt": "Mechanical Keyboard view 1"
+      },
+      {
+        "id": "prod_2_img_2",
+        "url": "https://picsum.photos/seed/mechanical-keyboard-fernway-1/1000/1000",
+        "alt": "Mechanical Keyboard view 2"
+      },
+      {
+        "id": "prod_2_img_3",
+        "url": "https://picsum.photos/seed/mechanical-keyboard-fernway-2/1000/1000",
+        "alt": "Mechanical Keyboard view 3"
+      },
+      {
+        "id": "prod_2_img_4",
+        "url": "https://picsum.photos/seed/mechanical-keyboard-fernway-3/1000/1000",
+        "alt": "Mechanical Keyboard view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 781.95,
+      "compareAtAmount": 1076.2,
+      "discountPercent": 27
+    },
+    "rating": {
+      "average": 4.9,
+      "totalCount": 354,
+      "distribution": {
+        "1": 45,
+        "2": 29,
+        "3": 53,
+        "4": 98,
+        "5": 129
+      }
+    },
+    "availability": "in_stock",
+    "stockCount": 222,
+    "sku": "01W1SEE38V",
+    "tags": [
+      "limited"
+    ],
+    "variants": [
+      {
+        "id": "prod_2_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_2_color_0",
+            "label": "Sandstone",
+            "value": "Sandstone",
+            "hexColor": "#b45309",
+            "inStock": true
+          },
+          {
+            "id": "prod_2_color_1",
+            "label": "Sage Green",
+            "value": "Sage Green",
+            "hexColor": "#4d7c0f",
+            "inStock": true
+          },
+          {
+            "id": "prod_2_color_2",
+            "label": "Rose",
+            "value": "Rose",
+            "hexColor": "#be185d",
+            "inStock": true
+          },
+          {
+            "id": "prod_2_color_3",
+            "label": "Midnight Black",
+            "value": "Midnight Black",
+            "hexColor": "#111827",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Fernway"
+          },
+          {
+            "label": "SKU",
+            "value": "SONT61X6"
+          },
+          {
+            "label": "Weight",
+            "value": "2.72 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "1 Year"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Bronze"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isTrending": true,
+    "isFlashDeal": false,
+    "flashDealEndsAt": "2026-07-17T17:07:28.843Z",
+    "relatedProductIds": [
+      "prod_6",
+      "prod_3",
+      "prod_4",
+      "prod_5"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_7"
+    ],
+    "createdAt": "2026-06-16T07:15:49.239Z"
+  },
+  {
+    "id": "prod_3",
+    "slug": "4k-ultra-hd-smart-tv-55-ridgeback",
+    "name": "4K Ultra HD Smart TV 55\"",
+    "brandId": "brand_13",
+    "brandName": "Ridgeback",
+    "brandSlug": "ridgeback",
+    "categoryId": "cat_1",
+    "categoryName": "Electronics",
+    "categorySlug": "electronics",
+    "shortDescription": "Built with premium materials 4k ultra hd smart tv 55\" from Ridgeback.",
+    "description": "Defaeco quod commodi vir corrumpo absens. Adamo arbustum auxilium. Paens socius conventus combibo centum vomica fugiat volup defendo.\n\nVideo termes pauper stips doloremque aliqua copia adsidue. Altus expedita custodia vulpes patruus teneo. Thymbra atque dolores stipes nesciunt.\n\nTibi ulterius dolore apto veniam quasi tenuis adeo consectetur. Occaecati creber texo depulso bonus consuasor. Creo aduro auctor ter.",
+    "images": [
+      {
+        "id": "prod_3_img_1",
+        "url": "https://picsum.photos/seed/4k-ultra-hd-smart-tv-55-ridgeback-0/1000/1000",
+        "alt": "4K Ultra HD Smart TV 55\" view 1"
+      },
+      {
+        "id": "prod_3_img_2",
+        "url": "https://picsum.photos/seed/4k-ultra-hd-smart-tv-55-ridgeback-1/1000/1000",
+        "alt": "4K Ultra HD Smart TV 55\" view 2"
+      },
+      {
+        "id": "prod_3_img_3",
+        "url": "https://picsum.photos/seed/4k-ultra-hd-smart-tv-55-ridgeback-2/1000/1000",
+        "alt": "4K Ultra HD Smart TV 55\" view 3"
+      },
+      {
+        "id": "prod_3_img_4",
+        "url": "https://picsum.photos/seed/4k-ultra-hd-smart-tv-55-ridgeback-3/1000/1000",
+        "alt": "4K Ultra HD Smart TV 55\" view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 722.64
+    },
+    "rating": {
+      "average": 4.2,
+      "totalCount": 321,
+      "distribution": {
+        "1": 10,
+        "2": 32,
+        "3": 36,
+        "4": 117,
+        "5": 126
+      }
+    },
+    "availability": "in_stock",
+    "stockCount": 131,
+    "sku": "NJWPEPTZLW",
+    "tags": [
+      "eco-friendly",
+      "limited"
+    ],
+    "variants": [
+      {
+        "id": "prod_3_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_3_color_0",
+            "label": "Midnight Black",
+            "value": "Midnight Black",
+            "hexColor": "#111827",
+            "inStock": true
+          },
+          {
+            "id": "prod_3_color_1",
+            "label": "Ocean Blue",
+            "value": "Ocean Blue",
+            "hexColor": "#1d4ed8",
+            "inStock": false
+          },
+          {
+            "id": "prod_3_color_2",
+            "label": "Sandstone",
+            "value": "Sandstone",
+            "hexColor": "#b45309",
+            "inStock": true
+          },
+          {
+            "id": "prod_3_color_3",
+            "label": "Sage Green",
+            "value": "Sage Green",
+            "hexColor": "#4d7c0f",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Ridgeback"
+          },
+          {
+            "label": "SKU",
+            "value": "OM6HATWI"
+          },
+          {
+            "label": "Weight",
+            "value": "5.7 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "2 Years"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Metal"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isBestSeller": false,
+    "isTrending": false,
+    "isFlashDeal": false,
+    "relatedProductIds": [
+      "prod_2",
+      "prod_8",
+      "prod_5"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_7"
+    ],
+    "createdAt": "2026-06-05T18:27:05.810Z"
+  },
+  {
+    "id": "prod_4",
+    "slug": "fitness-tracker-watch-nordholt",
+    "name": "Fitness Tracker Watch",
+    "brandId": "brand_1",
+    "brandName": "Nordholt",
+    "brandSlug": "nordholt",
+    "categoryId": "cat_1",
+    "categoryName": "Electronics",
+    "categorySlug": "electronics",
+    "shortDescription": "Designed for comfort and durability fitness tracker watch from Nordholt.",
+    "description": "Sunt taceo cunae quas animadverto. Victus teneo denego aestus. Dedico aegre considero deprimo.\n\nCupiditas tempora damnatio fugit adinventitias. Vester benigne appositus dolores tabella amor tribuo suscipio ciminatio. Officia alo vinco ullam.\n\nAnimi corona dens crebro stipes solum incidunt tamen. Dedico attero anser utilis. Coaegresco volup vel pecto cum terebro corrigo curo.",
+    "images": [
+      {
+        "id": "prod_4_img_1",
+        "url": "https://picsum.photos/seed/fitness-tracker-watch-nordholt-0/1000/1000",
+        "alt": "Fitness Tracker Watch view 1"
+      },
+      {
+        "id": "prod_4_img_2",
+        "url": "https://picsum.photos/seed/fitness-tracker-watch-nordholt-1/1000/1000",
+        "alt": "Fitness Tracker Watch view 2"
+      },
+      {
+        "id": "prod_4_img_3",
+        "url": "https://picsum.photos/seed/fitness-tracker-watch-nordholt-2/1000/1000",
+        "alt": "Fitness Tracker Watch view 3"
+      },
+      {
+        "id": "prod_4_img_4",
+        "url": "https://picsum.photos/seed/fitness-tracker-watch-nordholt-3/1000/1000",
+        "alt": "Fitness Tracker Watch view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 586.51,
+      "compareAtAmount": 903.09,
+      "discountPercent": 35
+    },
+    "rating": {
+      "average": 4,
+      "totalCount": 72,
+      "distribution": {
+        "1": 6,
+        "2": 5,
+        "3": 12,
+        "4": 27,
+        "5": 22
+      }
+    },
+    "availability": "in_stock",
+    "stockCount": 69,
+    "sku": "U1JRSLSDUW",
+    "tags": [
+      "bestseller"
+    ],
+    "variants": [
+      {
+        "id": "prod_4_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_4_color_0",
+            "label": "Rose",
+            "value": "Rose",
+            "hexColor": "#be185d",
+            "inStock": true
+          },
+          {
+            "id": "prod_4_color_1",
+            "label": "Ocean Blue",
+            "value": "Ocean Blue",
+            "hexColor": "#1d4ed8",
+            "inStock": true
+          },
+          {
+            "id": "prod_4_color_2",
+            "label": "Sage Green",
+            "value": "Sage Green",
+            "hexColor": "#4d7c0f",
+            "inStock": true
+          },
+          {
+            "id": "prod_4_color_3",
+            "label": "Sandstone",
+            "value": "Sandstone",
+            "hexColor": "#b45309",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Nordholt"
+          },
+          {
+            "label": "SKU",
+            "value": "WFXXQAQ7"
+          },
+          {
+            "label": "Weight",
+            "value": "1.64 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "2 Years"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Plastic"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isTrending": false,
+    "isFlashDeal": false,
+    "flashDealEndsAt": "2026-07-16T16:09:13.939Z",
+    "relatedProductIds": [
+      "prod_2",
+      "prod_8",
+      "prod_1"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_6",
+      "prod_7"
+    ],
+    "createdAt": "2026-03-11T00:39:59.591Z"
+  },
+  {
+    "id": "prod_5",
+    "slug": "portable-bluetooth-speaker-halcyon",
+    "name": "Portable Bluetooth Speaker",
+    "brandId": "brand_14",
+    "brandName": "Halcyon",
+    "brandSlug": "halcyon",
+    "categoryId": "cat_1",
+    "categoryName": "Electronics",
+    "categorySlug": "electronics",
+    "shortDescription": "Thoughtfully designed portable bluetooth speaker from Halcyon.",
+    "description": "Cunae admiratio urbanus deputo clementia beatus arcus. Suffragium sponte cohibeo audentia suscipio triduana cribro. Aspicio aut pauci antepono blanditiis corpus rerum tabula utor.\n\nTamquam cunabula corrupti adulatio sublime urbanus attero censura possimus deinde. Desipio corrumpo pectus cognomen versus delinquo angustus attonbitus celer tunc. Tumultus adipiscor incidunt cetera terminatio sub beneficium temeritas vestrum accedo.\n\nVinco tendo arx villa tribuo titulus aeneus totam vehemens. Communis defungo ager cognomen decens astrum considero tamen verto. Repellendus enim carbo.",
+    "images": [
+      {
+        "id": "prod_5_img_1",
+        "url": "https://picsum.photos/seed/portable-bluetooth-speaker-halcyon-0/1000/1000",
+        "alt": "Portable Bluetooth Speaker view 1"
+      },
+      {
+        "id": "prod_5_img_2",
+        "url": "https://picsum.photos/seed/portable-bluetooth-speaker-halcyon-1/1000/1000",
+        "alt": "Portable Bluetooth Speaker view 2"
+      },
+      {
+        "id": "prod_5_img_3",
+        "url": "https://picsum.photos/seed/portable-bluetooth-speaker-halcyon-2/1000/1000",
+        "alt": "Portable Bluetooth Speaker view 3"
+      },
+      {
+        "id": "prod_5_img_4",
+        "url": "https://picsum.photos/seed/portable-bluetooth-speaker-halcyon-3/1000/1000",
+        "alt": "Portable Bluetooth Speaker view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 118.47
+    },
+    "rating": {
+      "average": 3.8,
+      "totalCount": 318,
+      "distribution": {
+        "1": 22,
+        "2": 19,
+        "3": 56,
+        "4": 98,
+        "5": 123
+      }
+    },
+    "availability": "in_stock",
+    "stockCount": 115,
+    "sku": "LO8Y1BJ6ZS",
+    "tags": [
+      "limited"
+    ],
+    "variants": [
+      {
+        "id": "prod_5_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_5_color_0",
+            "label": "Sandstone",
+            "value": "Sandstone",
+            "hexColor": "#b45309",
+            "inStock": false
+          },
+          {
+            "id": "prod_5_color_1",
+            "label": "Rose",
+            "value": "Rose",
+            "hexColor": "#be185d",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Halcyon"
+          },
+          {
+            "label": "SKU",
+            "value": "03WCA9R9"
+          },
+          {
+            "label": "Weight",
+            "value": "3.87 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "2 Years"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Cotton"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": true,
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isTrending": true,
+    "isFlashDeal": false,
+    "relatedProductIds": [
+      "prod_1",
+      "prod_8",
+      "prod_7",
+      "prod_2"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_2",
+      "prod_4"
+    ],
+    "createdAt": "2025-10-06T21:40:46.711Z"
+  },
+  {
+    "id": "prod_6",
+    "slug": "usb-c-docking-station-ridgeback",
+    "name": "USB-C Docking Station",
+    "brandId": "brand_13",
+    "brandName": "Ridgeback",
+    "brandSlug": "ridgeback",
+    "categoryId": "cat_1",
+    "categoryName": "Electronics",
+    "categorySlug": "electronics",
+    "shortDescription": "Engineered for everyday use usb-c docking station from Ridgeback.",
+    "description": "Provident crepusculum caecus tenuis sunt aureus solitudo vulticulus. Degenero tergiversatio comitatus supplanto currus curia vivo tantillus vesica succedo. Uterque vestigium artificiose aiunt certe aedificium.\n\nOptio vestigium conforto attollo enim ago degusto maxime altus cetera. Adsum tunc copia ter coaegresco virtus subiungo temeritas comparo nam. Sapiente defendo culpo doloribus.\n\nVirgo torrens ulciscor volva peccatus autem demens amitto cribro. Cruentus corroboro vulgaris cupiditas vulgus tolero desino. Cursus candidus spiculum cohors.",
+    "images": [
+      {
+        "id": "prod_6_img_1",
+        "url": "https://picsum.photos/seed/usb-c-docking-station-ridgeback-0/1000/1000",
+        "alt": "USB-C Docking Station view 1"
+      },
+      {
+        "id": "prod_6_img_2",
+        "url": "https://picsum.photos/seed/usb-c-docking-station-ridgeback-1/1000/1000",
+        "alt": "USB-C Docking Station view 2"
+      },
+      {
+        "id": "prod_6_img_3",
+        "url": "https://picsum.photos/seed/usb-c-docking-station-ridgeback-2/1000/1000",
+        "alt": "USB-C Docking Station view 3"
+      },
+      {
+        "id": "prod_6_img_4",
+        "url": "https://picsum.photos/seed/usb-c-docking-station-ridgeback-3/1000/1000",
+        "alt": "USB-C Docking Station view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 756.8,
+      "compareAtAmount": 1190.44,
+      "discountPercent": 36
+    },
+    "rating": {
+      "average": 4.1,
+      "totalCount": 217,
+      "distribution": {
+        "1": 0,
+        "2": 8,
+        "3": 40,
+        "4": 73,
+        "5": 96
+      }
+    },
+    "availability": "in_stock",
+    "stockCount": 60,
+    "sku": "RAHRL2SDK6",
+    "tags": [
+      "new",
+      "bestseller"
+    ],
+    "variants": [
+      {
+        "id": "prod_6_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_6_color_0",
+            "label": "Sandstone",
+            "value": "Sandstone",
+            "hexColor": "#b45309",
+            "inStock": true
+          },
+          {
+            "id": "prod_6_color_1",
+            "label": "Midnight Black",
+            "value": "Midnight Black",
+            "hexColor": "#111827",
+            "inStock": true
+          },
+          {
+            "id": "prod_6_color_2",
+            "label": "Cloud White",
+            "value": "Cloud White",
+            "hexColor": "#f9fafb",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Ridgeback"
+          },
+          {
+            "label": "SKU",
+            "value": "Y1YQVADA"
+          },
+          {
+            "label": "Weight",
+            "value": "2.32 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "Lifetime"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Gold"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": true,
+    "isNewArrival": true,
+    "isBestSeller": true,
+    "isTrending": true,
+    "isFlashDeal": false,
+    "flashDealEndsAt": "2026-07-18T04:27:10.727Z",
+    "relatedProductIds": [
+      "prod_8",
+      "prod_7",
+      "prod_2"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_7",
+      "prod_2"
+    ],
+    "createdAt": "2025-11-24T07:21:37.583Z"
+  },
+  {
+    "id": "prod_7",
+    "slug": "mirrorless-digital-camera-fernway",
+    "name": "Mirrorless Digital Camera",
+    "brandId": "brand_12",
+    "brandName": "Fernway",
+    "brandSlug": "fernway",
+    "categoryId": "cat_1",
+    "categoryName": "Electronics",
+    "categorySlug": "electronics",
+    "shortDescription": "Crafted for lasting performance mirrorless digital camera from Fernway.",
+    "description": "Optio vorago tricesimus arx sol cohors. Theatrum sapiente delibero carcer. Stips claro suffoco.\n\nTenax sed incidunt fugiat apto. Basium mollitia studio asper tamquam tamdiu cunabula vita. Vorax contra campana.\n\nDenuncio expedita agnosco agnitio tristis ascisco ager acerbitas adopto thermae. Undique cinis cado cupressus vilis aduro trado bonus. Bene verbum vestrum ager via utor truculenter atrox.",
+    "images": [
+      {
+        "id": "prod_7_img_1",
+        "url": "https://picsum.photos/seed/mirrorless-digital-camera-fernway-0/1000/1000",
+        "alt": "Mirrorless Digital Camera view 1"
+      },
+      {
+        "id": "prod_7_img_2",
+        "url": "https://picsum.photos/seed/mirrorless-digital-camera-fernway-1/1000/1000",
+        "alt": "Mirrorless Digital Camera view 2"
+      },
+      {
+        "id": "prod_7_img_3",
+        "url": "https://picsum.photos/seed/mirrorless-digital-camera-fernway-2/1000/1000",
+        "alt": "Mirrorless Digital Camera view 3"
+      },
+      {
+        "id": "prod_7_img_4",
+        "url": "https://picsum.photos/seed/mirrorless-digital-camera-fernway-3/1000/1000",
+        "alt": "Mirrorless Digital Camera view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 834.33
+    },
+    "rating": {
+      "average": 4,
+      "totalCount": 435,
+      "distribution": {
+        "1": 0,
+        "2": 32,
+        "3": 67,
+        "4": 147,
+        "5": 189
+      }
+    },
+    "availability": "preorder",
+    "stockCount": 161,
+    "sku": "U8OBDGNRJO",
+    "tags": [
+      "new",
+      "popular",
+      "limited"
+    ],
+    "variants": [
+      {
+        "id": "prod_7_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_7_color_0",
+            "label": "Sage Green",
+            "value": "Sage Green",
+            "hexColor": "#4d7c0f",
+            "inStock": true
+          },
+          {
+            "id": "prod_7_color_1",
+            "label": "Rose",
+            "value": "Rose",
+            "hexColor": "#be185d",
+            "inStock": true
+          },
+          {
+            "id": "prod_7_color_2",
+            "label": "Cloud White",
+            "value": "Cloud White",
+            "hexColor": "#f9fafb",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Fernway"
+          },
+          {
+            "label": "SKU",
+            "value": "4G2DQP59"
+          },
+          {
+            "label": "Weight",
+            "value": "3.35 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "1 Year"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Cotton"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": true,
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isTrending": false,
+    "isFlashDeal": false,
+    "relatedProductIds": [
+      "prod_6",
+      "prod_2"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_6"
+    ],
+    "createdAt": "2025-12-19T16:19:02.056Z"
+  },
+  {
+    "id": "prod_8",
+    "slug": "gaming-laptop-16-pulseworks",
+    "name": "Gaming Laptop 16\"",
+    "brandId": "brand_6",
+    "brandName": "Pulseworks",
+    "brandSlug": "pulseworks",
+    "categoryId": "cat_1",
+    "categoryName": "Electronics",
+    "categorySlug": "electronics",
+    "shortDescription": "Built with premium materials gaming laptop 16\" from Pulseworks.",
+    "description": "Ultra aveho cribro trucido candidus derideo tempus. Vacuus soluta magnam administratio crustulum vinum ambulo velit deleniti. Amita combibo adinventitias eveniet.\n\nUbi conculco laboriosam teneo animus clarus antiquus officia aequitas tantillus. Vulgus tero sursum tactus vilis coerceo. Stipes utroque contigo cibo.\n\nQuibusdam deripio allatus vere eaque pecco super attonbitus. Culpa argentum socius despecto credo civitas accommodo usque corrumpo. Vita adnuo alii deficio benigne.",
+    "images": [
+      {
+        "id": "prod_8_img_1",
+        "url": "https://picsum.photos/seed/gaming-laptop-16-pulseworks-0/1000/1000",
+        "alt": "Gaming Laptop 16\" view 1"
+      },
+      {
+        "id": "prod_8_img_2",
+        "url": "https://picsum.photos/seed/gaming-laptop-16-pulseworks-1/1000/1000",
+        "alt": "Gaming Laptop 16\" view 2"
+      },
+      {
+        "id": "prod_8_img_3",
+        "url": "https://picsum.photos/seed/gaming-laptop-16-pulseworks-2/1000/1000",
+        "alt": "Gaming Laptop 16\" view 3"
+      },
+      {
+        "id": "prod_8_img_4",
+        "url": "https://picsum.photos/seed/gaming-laptop-16-pulseworks-3/1000/1000",
+        "alt": "Gaming Laptop 16\" view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 209.24
+    },
+    "rating": {
+      "average": 3.8,
+      "totalCount": 72,
+      "distribution": {
+        "1": 5,
+        "2": 7,
+        "3": 8,
+        "4": 20,
+        "5": 32
+      }
+    },
+    "availability": "low_stock",
+    "stockCount": 7,
+    "sku": "YGW0Y2OO5V",
+    "tags": [
+      "limited",
+      "new",
+      "eco-friendly"
+    ],
+    "variants": [
+      {
+        "id": "prod_8_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_8_color_0",
+            "label": "Sage Green",
+            "value": "Sage Green",
+            "hexColor": "#4d7c0f",
+            "inStock": true
+          },
+          {
+            "id": "prod_8_color_1",
+            "label": "Ocean Blue",
+            "value": "Ocean Blue",
+            "hexColor": "#1d4ed8",
+            "inStock": true
+          },
+          {
+            "id": "prod_8_color_2",
+            "label": "Sandstone",
+            "value": "Sandstone",
+            "hexColor": "#b45309",
+            "inStock": true
+          },
+          {
+            "id": "prod_8_color_3",
+            "label": "Rose",
+            "value": "Rose",
+            "hexColor": "#be185d",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Pulseworks"
+          },
+          {
+            "label": "SKU",
+            "value": "YW0GPKUF"
+          },
+          {
+            "label": "Weight",
+            "value": "3.31 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "6 Months"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Wooden"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isTrending": false,
+    "isFlashDeal": false,
+    "relatedProductIds": [
+      "prod_4",
+      "prod_6",
+      "prod_7"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_7"
+    ],
+    "createdAt": "2025-12-04T15:50:17.915Z"
+  },
+  {
+    "id": "prod_9",
+    "slug": "classic-fit-denim-jacket-crestline",
+    "name": "Classic Fit Denim Jacket",
+    "brandId": "brand_4",
+    "brandName": "Crestline",
+    "brandSlug": "crestline",
+    "categoryId": "cat_2",
+    "categoryName": "Fashion",
+    "categorySlug": "fashion",
+    "shortDescription": "Designed for comfort and durability classic fit denim jacket from Crestline.",
+    "description": "Celo totus eos ustilo thymbra. Atque decimus harum creber. Crudelis sustineo antepono delicate reprehenderit.\n\nAequitas thesaurus venustas minima solvo vulticulus reiciendis vester aestivus aer. Creator ver voluptatibus admiratio aperio ver vitae arcesso libero crustulum. Aptus decimus doloribus blanditiis vinco succedo cornu earum.\n\nAmet cunae defaeco calco verecundia currus careo arbustum canis. Est una unde tollo vivo tersus tot totam. Sophismata comminor agnitio cunae.",
+    "images": [
+      {
+        "id": "prod_9_img_1",
+        "url": "https://picsum.photos/seed/classic-fit-denim-jacket-crestline-0/1000/1000",
+        "alt": "Classic Fit Denim Jacket view 1"
+      },
+      {
+        "id": "prod_9_img_2",
+        "url": "https://picsum.photos/seed/classic-fit-denim-jacket-crestline-1/1000/1000",
+        "alt": "Classic Fit Denim Jacket view 2"
+      },
+      {
+        "id": "prod_9_img_3",
+        "url": "https://picsum.photos/seed/classic-fit-denim-jacket-crestline-2/1000/1000",
+        "alt": "Classic Fit Denim Jacket view 3"
+      },
+      {
+        "id": "prod_9_img_4",
+        "url": "https://picsum.photos/seed/classic-fit-denim-jacket-crestline-3/1000/1000",
+        "alt": "Classic Fit Denim Jacket view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 59.5
+    },
+    "rating": {
+      "average": 4.4,
+      "totalCount": 268,
+      "distribution": {
+        "1": 10,
+        "2": 17,
+        "3": 47,
+        "4": 88,
+        "5": 106
+      }
+    },
+    "availability": "in_stock",
+    "stockCount": 201,
+    "sku": "J5BR3P3P1G",
+    "tags": [
+      "new",
+      "eco-friendly"
+    ],
+    "variants": [
+      {
+        "id": "prod_9_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_9_color_0",
+            "label": "Midnight Black",
+            "value": "Midnight Black",
+            "hexColor": "#111827",
+            "inStock": true
+          },
+          {
+            "id": "prod_9_color_1",
+            "label": "Cloud White",
+            "value": "Cloud White",
+            "hexColor": "#f9fafb",
+            "inStock": false
+          },
+          {
+            "id": "prod_9_color_2",
+            "label": "Ocean Blue",
+            "value": "Ocean Blue",
+            "hexColor": "#1d4ed8",
+            "inStock": true
+          }
+        ]
+      },
+      {
+        "id": "prod_9_var_size",
+        "name": "size",
+        "label": "Size",
+        "options": [
+          {
+            "id": "prod_9_size_0",
+            "label": "XS",
+            "value": "XS",
+            "inStock": true
+          },
+          {
+            "id": "prod_9_size_1",
+            "label": "M",
+            "value": "M",
+            "inStock": true
+          },
+          {
+            "id": "prod_9_size_2",
+            "label": "XL",
+            "value": "XL",
+            "inStock": true
+          },
+          {
+            "id": "prod_9_size_3",
+            "label": "L",
+            "value": "L",
+            "inStock": true
+          },
+          {
+            "id": "prod_9_size_4",
+            "label": "XXL",
+            "value": "XXL",
+            "inStock": true
+          },
+          {
+            "id": "prod_9_size_5",
+            "label": "S",
+            "value": "S",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Crestline"
+          },
+          {
+            "label": "SKU",
+            "value": "RE0OY8PN"
+          },
+          {
+            "label": "Weight",
+            "value": "6.69 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "6 Months"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Concrete"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isTrending": false,
+    "isFlashDeal": false,
+    "relatedProductIds": [
+      "prod_12",
+      "prod_14",
+      "prod_11"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_10"
+    ],
+    "createdAt": "2026-06-01T17:13:07.256Z"
+  },
+  {
+    "id": "prod_10",
+    "slug": "merino-wool-sweater-wildwood-co",
+    "name": "Merino Wool Sweater",
+    "brandId": "brand_9",
+    "brandName": "Wildwood Co.",
+    "brandSlug": "wildwood-co",
+    "categoryId": "cat_2",
+    "categoryName": "Fashion",
+    "categorySlug": "fashion",
+    "shortDescription": "Engineered for everyday use merino wool sweater from Wildwood Co..",
+    "description": "Crinis templum deleo tyrannus velit caterva mollitia crinis tepidus. Antea tondeo laborum similique quaerat eaque caput tondeo argentum benevolentia. Candidus at talio contabesco trepide vis thymbra somniculosus blandior.\n\nAbbas officia considero dapifer cicuta curatio. Sto aeneus trado ait alias cometes tabernus laboriosam condico creator. Libero abduco labore tricesimus odio vulnero apparatus caute.\n\nVesco deinde canonicus dolorum recusandae velut tamen aeneus excepturi. Fugiat correptius tumultus nihil tamen cognomen xiphias terreo. Turbo cultellus ulciscor tergeo deputo.",
+    "images": [
+      {
+        "id": "prod_10_img_1",
+        "url": "https://picsum.photos/seed/merino-wool-sweater-wildwood-co-0/1000/1000",
+        "alt": "Merino Wool Sweater view 1"
+      },
+      {
+        "id": "prod_10_img_2",
+        "url": "https://picsum.photos/seed/merino-wool-sweater-wildwood-co-1/1000/1000",
+        "alt": "Merino Wool Sweater view 2"
+      },
+      {
+        "id": "prod_10_img_3",
+        "url": "https://picsum.photos/seed/merino-wool-sweater-wildwood-co-2/1000/1000",
+        "alt": "Merino Wool Sweater view 3"
+      },
+      {
+        "id": "prod_10_img_4",
+        "url": "https://picsum.photos/seed/merino-wool-sweater-wildwood-co-3/1000/1000",
+        "alt": "Merino Wool Sweater view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 458.01,
+      "compareAtAmount": 717.38,
+      "discountPercent": 36
+    },
+    "rating": {
+      "average": 3.5,
+      "totalCount": 36,
+      "distribution": {
+        "1": 3,
+        "2": 3,
+        "3": 5,
+        "4": 13,
+        "5": 12
+      }
+    },
+    "availability": "in_stock",
+    "stockCount": 77,
+    "sku": "RU4MAC6XZT",
+    "tags": [
+      "new",
+      "popular"
+    ],
+    "variants": [
+      {
+        "id": "prod_10_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_10_color_0",
+            "label": "Cloud White",
+            "value": "Cloud White",
+            "hexColor": "#f9fafb",
+            "inStock": true
+          },
+          {
+            "id": "prod_10_color_1",
+            "label": "Ocean Blue",
+            "value": "Ocean Blue",
+            "hexColor": "#1d4ed8",
+            "inStock": false
+          },
+          {
+            "id": "prod_10_color_2",
+            "label": "Midnight Black",
+            "value": "Midnight Black",
+            "hexColor": "#111827",
+            "inStock": true
+          },
+          {
+            "id": "prod_10_color_3",
+            "label": "Sandstone",
+            "value": "Sandstone",
+            "hexColor": "#b45309",
+            "inStock": true
+          }
+        ]
+      },
+      {
+        "id": "prod_10_var_size",
+        "name": "size",
+        "label": "Size",
+        "options": [
+          {
+            "id": "prod_10_size_0",
+            "label": "L",
+            "value": "L",
+            "inStock": true
+          },
+          {
+            "id": "prod_10_size_1",
+            "label": "M",
+            "value": "M",
+            "inStock": true
+          },
+          {
+            "id": "prod_10_size_2",
+            "label": "S",
+            "value": "S",
+            "inStock": true
+          },
+          {
+            "id": "prod_10_size_3",
+            "label": "XXL",
+            "value": "XXL",
+            "inStock": true
+          },
+          {
+            "id": "prod_10_size_4",
+            "label": "XL",
+            "value": "XL",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Wildwood Co."
+          },
+          {
+            "label": "SKU",
+            "value": "XRTS6505"
+          },
+          {
+            "label": "Weight",
+            "value": "3.62 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "6 Months"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Rubber"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": true,
+    "isNewArrival": false,
+    "isBestSeller": true,
+    "isTrending": false,
+    "isFlashDeal": false,
+    "flashDealEndsAt": "2026-07-17T00:13:18.396Z",
+    "relatedProductIds": [
+      "prod_12",
+      "prod_9",
+      "prod_15",
+      "prod_13"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_11"
+    ],
+    "createdAt": "2025-12-31T23:52:07.456Z"
+  },
+  {
+    "id": "prod_11",
+    "slug": "everyday-sneakers-pulseworks",
+    "name": "Everyday Sneakers",
+    "brandId": "brand_6",
+    "brandName": "Pulseworks",
+    "brandSlug": "pulseworks",
+    "categoryId": "cat_2",
+    "categoryName": "Fashion",
+    "categorySlug": "fashion",
+    "shortDescription": "Thoughtfully designed everyday sneakers from Pulseworks.",
+    "description": "Valeo aureus aperio denuncio solus sopor tabula trado sortitus tero. Corporis stillicidium contabesco atrox baiulus cumque sollers. Talio clam traho atrocitas taedium.\n\nDebeo capitulus quidem demo balbus. Beatus alius adulatio arbor corrupti. Ago deputo tempore vox coerceo.\n\nCertus supra acerbitas concido tui. Tardus aufero sponte uxor quis. Advenio centum abbas coaegresco calco beatus.",
+    "images": [
+      {
+        "id": "prod_11_img_1",
+        "url": "https://picsum.photos/seed/everyday-sneakers-pulseworks-0/1000/1000",
+        "alt": "Everyday Sneakers view 1"
+      },
+      {
+        "id": "prod_11_img_2",
+        "url": "https://picsum.photos/seed/everyday-sneakers-pulseworks-1/1000/1000",
+        "alt": "Everyday Sneakers view 2"
+      },
+      {
+        "id": "prod_11_img_3",
+        "url": "https://picsum.photos/seed/everyday-sneakers-pulseworks-2/1000/1000",
+        "alt": "Everyday Sneakers view 3"
+      },
+      {
+        "id": "prod_11_img_4",
+        "url": "https://picsum.photos/seed/everyday-sneakers-pulseworks-3/1000/1000",
+        "alt": "Everyday Sneakers view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 604.79,
+      "compareAtAmount": 868.06,
+      "discountPercent": 30
+    },
+    "rating": {
+      "average": 4,
+      "totalCount": 133,
+      "distribution": {
+        "1": 0,
+        "2": 10,
+        "3": 24,
+        "4": 48,
+        "5": 51
+      }
+    },
+    "availability": "in_stock",
+    "stockCount": 99,
+    "sku": "4JC49SGPZF",
+    "tags": [
+      "new"
+    ],
+    "variants": [
+      {
+        "id": "prod_11_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_11_color_0",
+            "label": "Sandstone",
+            "value": "Sandstone",
+            "hexColor": "#b45309",
+            "inStock": true
+          },
+          {
+            "id": "prod_11_color_1",
+            "label": "Midnight Black",
+            "value": "Midnight Black",
+            "hexColor": "#111827",
+            "inStock": true
+          },
+          {
+            "id": "prod_11_color_2",
+            "label": "Cloud White",
+            "value": "Cloud White",
+            "hexColor": "#f9fafb",
+            "inStock": true
+          },
+          {
+            "id": "prod_11_color_3",
+            "label": "Ocean Blue",
+            "value": "Ocean Blue",
+            "hexColor": "#1d4ed8",
+            "inStock": true
+          }
+        ]
+      },
+      {
+        "id": "prod_11_var_size",
+        "name": "size",
+        "label": "Size",
+        "options": [
+          {
+            "id": "prod_11_size_0",
+            "label": "M",
+            "value": "M",
+            "inStock": true
+          },
+          {
+            "id": "prod_11_size_1",
+            "label": "S",
+            "value": "S",
+            "inStock": false
+          },
+          {
+            "id": "prod_11_size_2",
+            "label": "L",
+            "value": "L",
+            "inStock": true
+          },
+          {
+            "id": "prod_11_size_3",
+            "label": "XS",
+            "value": "XS",
+            "inStock": true
+          },
+          {
+            "id": "prod_11_size_4",
+            "label": "XL",
+            "value": "XL",
+            "inStock": true
+          },
+          {
+            "id": "prod_11_size_5",
+            "label": "XXL",
+            "value": "XXL",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Pulseworks"
+          },
+          {
+            "label": "SKU",
+            "value": "HIC5D2FT"
+          },
+          {
+            "label": "Weight",
+            "value": "7.16 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "Lifetime"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Bamboo"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": true,
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isTrending": true,
+    "isFlashDeal": true,
+    "flashDealEndsAt": "2026-07-17T03:16:59.466Z",
+    "relatedProductIds": [
+      "prod_13",
+      "prod_12",
+      "prod_10"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_12"
+    ],
+    "createdAt": "2026-03-20T00:13:41.424Z"
+  },
+  {
+    "id": "prod_12",
+    "slug": "tailored-chino-trousers-nordholt",
+    "name": "Tailored Chino Trousers",
+    "brandId": "brand_1",
+    "brandName": "Nordholt",
+    "brandSlug": "nordholt",
+    "categoryId": "cat_2",
+    "categoryName": "Fashion",
+    "categorySlug": "fashion",
+    "shortDescription": "Designed for comfort and durability tailored chino trousers from Nordholt.",
+    "description": "Cui venio super denego curto tamquam. Ait aptus derideo tendo ascisco caelum admiratio cattus. Dicta aestus vesica.\n\nAqua adsuesco quod virgo aut turpis pauper. Possimus cedo antepono vae reiciendis usus. Minus texo casus.\n\nContra vigor voveo. Illum constans stips caterva expedita. Articulus adulatio deficio tego verecundia veritas corrumpo celebrer arceo coadunatio.",
+    "images": [
+      {
+        "id": "prod_12_img_1",
+        "url": "https://picsum.photos/seed/tailored-chino-trousers-nordholt-0/1000/1000",
+        "alt": "Tailored Chino Trousers view 1"
+      },
+      {
+        "id": "prod_12_img_2",
+        "url": "https://picsum.photos/seed/tailored-chino-trousers-nordholt-1/1000/1000",
+        "alt": "Tailored Chino Trousers view 2"
+      },
+      {
+        "id": "prod_12_img_3",
+        "url": "https://picsum.photos/seed/tailored-chino-trousers-nordholt-2/1000/1000",
+        "alt": "Tailored Chino Trousers view 3"
+      },
+      {
+        "id": "prod_12_img_4",
+        "url": "https://picsum.photos/seed/tailored-chino-trousers-nordholt-3/1000/1000",
+        "alt": "Tailored Chino Trousers view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 533.93
+    },
+    "rating": {
+      "average": 4.9,
+      "totalCount": 68,
+      "distribution": {
+        "1": 12,
+        "2": 6,
+        "3": 10,
+        "4": 20,
+        "5": 20
+      }
+    },
+    "availability": "in_stock",
+    "stockCount": 162,
+    "sku": "NQI6D0CYYS",
+    "tags": [
+      "popular",
+      "new"
+    ],
+    "variants": [
+      {
+        "id": "prod_12_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_12_color_0",
+            "label": "Sage Green",
+            "value": "Sage Green",
+            "hexColor": "#4d7c0f",
+            "inStock": true
+          },
+          {
+            "id": "prod_12_color_1",
+            "label": "Midnight Black",
+            "value": "Midnight Black",
+            "hexColor": "#111827",
+            "inStock": true
+          },
+          {
+            "id": "prod_12_color_2",
+            "label": "Rose",
+            "value": "Rose",
+            "hexColor": "#be185d",
+            "inStock": true
+          },
+          {
+            "id": "prod_12_color_3",
+            "label": "Ocean Blue",
+            "value": "Ocean Blue",
+            "hexColor": "#1d4ed8",
+            "inStock": true
+          }
+        ]
+      },
+      {
+        "id": "prod_12_var_size",
+        "name": "size",
+        "label": "Size",
+        "options": [
+          {
+            "id": "prod_12_size_0",
+            "label": "XS",
+            "value": "XS",
+            "inStock": false
+          },
+          {
+            "id": "prod_12_size_1",
+            "label": "S",
+            "value": "S",
+            "inStock": false
+          },
+          {
+            "id": "prod_12_size_2",
+            "label": "L",
+            "value": "L",
+            "inStock": true
+          },
+          {
+            "id": "prod_12_size_3",
+            "label": "XL",
+            "value": "XL",
+            "inStock": true
+          },
+          {
+            "id": "prod_12_size_4",
+            "label": "XXL",
+            "value": "XXL",
+            "inStock": true
+          },
+          {
+            "id": "prod_12_size_5",
+            "label": "M",
+            "value": "M",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Nordholt"
+          },
+          {
+            "label": "SKU",
+            "value": "P519BLT6"
+          },
+          {
+            "label": "Weight",
+            "value": "3.33 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "Lifetime"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Aluminum"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isBestSeller": false,
+    "isTrending": false,
+    "isFlashDeal": false,
+    "relatedProductIds": [
+      "prod_9",
+      "prod_13",
+      "prod_11"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_15"
+    ],
+    "createdAt": "2026-07-10T23:45:48.766Z"
+  },
+  {
+    "id": "prod_13",
+    "slug": "lightweight-rain-jacket-fernway",
+    "name": "Lightweight Rain Jacket",
+    "brandId": "brand_12",
+    "brandName": "Fernway",
+    "brandSlug": "fernway",
+    "categoryId": "cat_2",
+    "categoryName": "Fashion",
+    "categorySlug": "fashion",
+    "shortDescription": "Designed for comfort and durability lightweight rain jacket from Fernway.",
+    "description": "Animi subito clam. Vesica ademptio amita absque amet truculenter tamen. Amor veritatis tergiversatio chirographum vigilo deorsum auditor advenio adfectus spero.\n\nIpsam perferendis vero vivo administratio cornu vindico demens dolore. Voveo caveo cura claro adiuvo suus vigor. Saepe porro cavus aperte.\n\nAttonbitus surgo vigor blandior sponte annus clam talus adfero vaco. Adulescens aequitas animus depono verumtamen ara suscipit absorbeo arceo alii. Tyrannus curis curo clamo vomer peccatus desidero officia animi voluptatum.",
+    "images": [
+      {
+        "id": "prod_13_img_1",
+        "url": "https://picsum.photos/seed/lightweight-rain-jacket-fernway-0/1000/1000",
+        "alt": "Lightweight Rain Jacket view 1"
+      },
+      {
+        "id": "prod_13_img_2",
+        "url": "https://picsum.photos/seed/lightweight-rain-jacket-fernway-1/1000/1000",
+        "alt": "Lightweight Rain Jacket view 2"
+      },
+      {
+        "id": "prod_13_img_3",
+        "url": "https://picsum.photos/seed/lightweight-rain-jacket-fernway-2/1000/1000",
+        "alt": "Lightweight Rain Jacket view 3"
+      },
+      {
+        "id": "prod_13_img_4",
+        "url": "https://picsum.photos/seed/lightweight-rain-jacket-fernway-3/1000/1000",
+        "alt": "Lightweight Rain Jacket view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 601
+    },
+    "rating": {
+      "average": 4.3,
+      "totalCount": 269,
+      "distribution": {
+        "1": 26,
+        "2": 21,
+        "3": 43,
+        "4": 106,
+        "5": 73
+      }
+    },
+    "availability": "in_stock",
+    "stockCount": 97,
+    "sku": "7PP77030J3",
+    "tags": [
+      "popular",
+      "limited",
+      "eco-friendly"
+    ],
+    "variants": [
+      {
+        "id": "prod_13_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_13_color_0",
+            "label": "Sandstone",
+            "value": "Sandstone",
+            "hexColor": "#b45309",
+            "inStock": false
+          },
+          {
+            "id": "prod_13_color_1",
+            "label": "Cloud White",
+            "value": "Cloud White",
+            "hexColor": "#f9fafb",
+            "inStock": true
+          }
+        ]
+      },
+      {
+        "id": "prod_13_var_size",
+        "name": "size",
+        "label": "Size",
+        "options": [
+          {
+            "id": "prod_13_size_0",
+            "label": "S",
+            "value": "S",
+            "inStock": true
+          },
+          {
+            "id": "prod_13_size_1",
+            "label": "XL",
+            "value": "XL",
+            "inStock": true
+          },
+          {
+            "id": "prod_13_size_2",
+            "label": "XXL",
+            "value": "XXL",
+            "inStock": false
+          },
+          {
+            "id": "prod_13_size_3",
+            "label": "XS",
+            "value": "XS",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Fernway"
+          },
+          {
+            "label": "SKU",
+            "value": "RQ2CP54T"
+          },
+          {
+            "label": "Weight",
+            "value": "2.9 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "2 Years"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Aluminum"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isBestSeller": false,
+    "isTrending": true,
+    "isFlashDeal": false,
+    "relatedProductIds": [
+      "prod_11",
+      "prod_12",
+      "prod_14",
+      "prod_15"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_11"
+    ],
+    "createdAt": "2026-05-18T03:46:47.782Z"
+  },
+  {
+    "id": "prod_14",
+    "slug": "leather-crossbody-bag-aeroline",
+    "name": "Leather Crossbody Bag",
+    "brandId": "brand_3",
+    "brandName": "Aeroline",
+    "brandSlug": "aeroline",
+    "categoryId": "cat_2",
+    "categoryName": "Fashion",
+    "categorySlug": "fashion",
+    "shortDescription": "Built with premium materials leather crossbody bag from Aeroline.",
+    "description": "Sui vulnero crux. Carpo cibo pauper voveo capitulus. Truculenter adeptio reiciendis depulso soluta valeo utroque suscipio creptio conspergo.\n\nTonsor sto traho agnosco. Videlicet bos suppono cursim casso. Amet commemoro alii modi tristis stips ubi carcer crux.\n\nAsper abduco coepi tempore acies acies sumptus spiritus. Arto amaritudo earum aurum voluntarius. Asper tepesco acidus cogito molestiae valens urbanus.",
+    "images": [
+      {
+        "id": "prod_14_img_1",
+        "url": "https://picsum.photos/seed/leather-crossbody-bag-aeroline-0/1000/1000",
+        "alt": "Leather Crossbody Bag view 1"
+      },
+      {
+        "id": "prod_14_img_2",
+        "url": "https://picsum.photos/seed/leather-crossbody-bag-aeroline-1/1000/1000",
+        "alt": "Leather Crossbody Bag view 2"
+      },
+      {
+        "id": "prod_14_img_3",
+        "url": "https://picsum.photos/seed/leather-crossbody-bag-aeroline-2/1000/1000",
+        "alt": "Leather Crossbody Bag view 3"
+      },
+      {
+        "id": "prod_14_img_4",
+        "url": "https://picsum.photos/seed/leather-crossbody-bag-aeroline-3/1000/1000",
+        "alt": "Leather Crossbody Bag view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 371.42,
+      "compareAtAmount": 588.65,
+      "discountPercent": 37
+    },
+    "rating": {
+      "average": 4.3,
+      "totalCount": 55,
+      "distribution": {
+        "1": 9,
+        "2": 5,
+        "3": 8,
+        "4": 16,
+        "5": 17
+      }
+    },
+    "availability": "preorder",
+    "stockCount": 57,
+    "sku": "Y7DN4DKRYI",
+    "tags": [
+      "premium",
+      "limited"
+    ],
+    "variants": [
+      {
+        "id": "prod_14_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_14_color_0",
+            "label": "Cloud White",
+            "value": "Cloud White",
+            "hexColor": "#f9fafb",
+            "inStock": true
+          },
+          {
+            "id": "prod_14_color_1",
+            "label": "Midnight Black",
+            "value": "Midnight Black",
+            "hexColor": "#111827",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Aeroline"
+          },
+          {
+            "label": "SKU",
+            "value": "WY816LWB"
+          },
+          {
+            "label": "Weight",
+            "value": "1.12 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "1 Year"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Aluminum"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isTrending": false,
+    "isFlashDeal": true,
+    "flashDealEndsAt": "2026-07-16T10:02:45.070Z",
+    "relatedProductIds": [
+      "prod_9",
+      "prod_15",
+      "prod_13",
+      "prod_10"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_13"
+    ],
+    "createdAt": "2025-09-09T06:02:42.914Z"
+  },
+  {
+    "id": "prod_15",
+    "slug": "cotton-oxford-shirt-aeroline",
+    "name": "Cotton Oxford Shirt",
+    "brandId": "brand_3",
+    "brandName": "Aeroline",
+    "brandSlug": "aeroline",
+    "categoryId": "cat_2",
+    "categoryName": "Fashion",
+    "categorySlug": "fashion",
+    "shortDescription": "Designed for comfort and durability cotton oxford shirt from Aeroline.",
+    "description": "Desidero valde articulus dens perferendis vorax. Iusto aetas et voveo cursim delinquo nulla deorsum tardus stipes. Depromo vomer sursum vehemens clementia cattus assentator.\n\nCaste stabilis libero vel sum ipsum traho ars. Qui vallum dedico culpa. Circumvenio velociter error strues tondeo spoliatio spiculum.\n\nUxor tenetur quas pectus toties currus. Terga deporto ancilla deputo clibanus et. Defaeco molestias tener praesentium tracto contabesco.",
+    "images": [
+      {
+        "id": "prod_15_img_1",
+        "url": "https://picsum.photos/seed/cotton-oxford-shirt-aeroline-0/1000/1000",
+        "alt": "Cotton Oxford Shirt view 1"
+      },
+      {
+        "id": "prod_15_img_2",
+        "url": "https://picsum.photos/seed/cotton-oxford-shirt-aeroline-1/1000/1000",
+        "alt": "Cotton Oxford Shirt view 2"
+      },
+      {
+        "id": "prod_15_img_3",
+        "url": "https://picsum.photos/seed/cotton-oxford-shirt-aeroline-2/1000/1000",
+        "alt": "Cotton Oxford Shirt view 3"
+      },
+      {
+        "id": "prod_15_img_4",
+        "url": "https://picsum.photos/seed/cotton-oxford-shirt-aeroline-3/1000/1000",
+        "alt": "Cotton Oxford Shirt view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 159.39,
+      "compareAtAmount": 223.42,
+      "discountPercent": 29
+    },
+    "rating": {
+      "average": 4.1,
+      "totalCount": 143,
+      "distribution": {
+        "1": 23,
+        "2": 10,
+        "3": 20,
+        "4": 46,
+        "5": 44
+      }
+    },
+    "availability": "in_stock",
+    "stockCount": 30,
+    "sku": "GR6XT2TVS4",
+    "tags": [
+      "eco-friendly"
+    ],
+    "variants": [
+      {
+        "id": "prod_15_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_15_color_0",
+            "label": "Midnight Black",
+            "value": "Midnight Black",
+            "hexColor": "#111827",
+            "inStock": true
+          },
+          {
+            "id": "prod_15_color_1",
+            "label": "Ocean Blue",
+            "value": "Ocean Blue",
+            "hexColor": "#1d4ed8",
+            "inStock": true
+          },
+          {
+            "id": "prod_15_color_2",
+            "label": "Sandstone",
+            "value": "Sandstone",
+            "hexColor": "#b45309",
+            "inStock": true
+          }
+        ]
+      },
+      {
+        "id": "prod_15_var_size",
+        "name": "size",
+        "label": "Size",
+        "options": [
+          {
+            "id": "prod_15_size_0",
+            "label": "XS",
+            "value": "XS",
+            "inStock": false
+          },
+          {
+            "id": "prod_15_size_1",
+            "label": "XL",
+            "value": "XL",
+            "inStock": false
+          },
+          {
+            "id": "prod_15_size_2",
+            "label": "XXL",
+            "value": "XXL",
+            "inStock": true
+          },
+          {
+            "id": "prod_15_size_3",
+            "label": "M",
+            "value": "M",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Aeroline"
+          },
+          {
+            "label": "SKU",
+            "value": "V8KIZ0ER"
+          },
+          {
+            "label": "Weight",
+            "value": "4.62 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "1 Year"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Rubber"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isBestSeller": false,
+    "isTrending": false,
+    "isFlashDeal": true,
+    "flashDealEndsAt": "2026-07-18T12:01:11.175Z",
+    "relatedProductIds": [
+      "prod_10",
+      "prod_9",
+      "prod_14",
+      "prod_11"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_9",
+      "prod_10"
+    ],
+    "createdAt": "2025-12-27T06:26:11.264Z"
+  },
+  {
+    "id": "prod_16",
+    "slug": "ergonomic-office-chair-voltrix",
+    "name": "Ergonomic Office Chair",
+    "brandId": "brand_2",
+    "brandName": "Voltrix",
+    "brandSlug": "voltrix",
+    "categoryId": "cat_3",
+    "categoryName": "Home & Living",
+    "categorySlug": "home-living",
+    "shortDescription": "Crafted for lasting performance ergonomic office chair from Voltrix.",
+    "description": "Vapulus thema triumphus summa. Magni suppono delicate odio arcus. Adsuesco averto tendo.\n\nSequi colo summopere adulescens adsidue vulgivagus quas. Trado viscus sunt asper odio congregatio thymum adduco. Timor adipisci tumultus.\n\nDucimus crustulum tactus. Ustulo tolero centum amicitia statua volutabrum decumbo distinctio contabesco itaque. Tondeo coniecto vito ustulo.",
+    "images": [
+      {
+        "id": "prod_16_img_1",
+        "url": "https://picsum.photos/seed/ergonomic-office-chair-voltrix-0/1000/1000",
+        "alt": "Ergonomic Office Chair view 1"
+      },
+      {
+        "id": "prod_16_img_2",
+        "url": "https://picsum.photos/seed/ergonomic-office-chair-voltrix-1/1000/1000",
+        "alt": "Ergonomic Office Chair view 2"
+      },
+      {
+        "id": "prod_16_img_3",
+        "url": "https://picsum.photos/seed/ergonomic-office-chair-voltrix-2/1000/1000",
+        "alt": "Ergonomic Office Chair view 3"
+      },
+      {
+        "id": "prod_16_img_4",
+        "url": "https://picsum.photos/seed/ergonomic-office-chair-voltrix-3/1000/1000",
+        "alt": "Ergonomic Office Chair view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 519.67
+    },
+    "rating": {
+      "average": 5,
+      "totalCount": 278,
+      "distribution": {
+        "1": 15,
+        "2": 17,
+        "3": 43,
+        "4": 100,
+        "5": 103
+      }
+    },
+    "availability": "in_stock",
+    "stockCount": 146,
+    "sku": "0UACN8KFH8",
+    "tags": [
+      "premium"
+    ],
+    "variants": [
+      {
+        "id": "prod_16_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_16_color_0",
+            "label": "Rose",
+            "value": "Rose",
+            "hexColor": "#be185d",
+            "inStock": true
+          },
+          {
+            "id": "prod_16_color_1",
+            "label": "Sandstone",
+            "value": "Sandstone",
+            "hexColor": "#b45309",
+            "inStock": true
+          },
+          {
+            "id": "prod_16_color_2",
+            "label": "Midnight Black",
+            "value": "Midnight Black",
+            "hexColor": "#111827",
+            "inStock": false
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Voltrix"
+          },
+          {
+            "label": "SKU",
+            "value": "H681Q4SM"
+          },
+          {
+            "label": "Weight",
+            "value": "1.69 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "6 Months"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Steel"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": true,
+    "isNewArrival": true,
+    "isBestSeller": false,
+    "isTrending": false,
+    "isFlashDeal": false,
+    "relatedProductIds": [
+      "prod_17",
+      "prod_18"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_21",
+      "prod_17"
+    ],
+    "createdAt": "2026-07-04T23:05:15.477Z"
+  },
+  {
+    "id": "prod_17",
+    "slug": "oak-coffee-table-crestline",
+    "name": "Oak Coffee Table",
+    "brandId": "brand_4",
+    "brandName": "Crestline",
+    "brandSlug": "crestline",
+    "categoryId": "cat_3",
+    "categoryName": "Home & Living",
+    "categorySlug": "home-living",
+    "shortDescription": "Thoughtfully designed oak coffee table from Crestline.",
+    "description": "Adeo viscus cognomen ad defaeco acies auctus. Atrocitas aduro ancilla sponte deputo. Angelus stillicidium arcus consequuntur cattus depereo vereor.\n\nEaque quae tonsor. Alveus quas statua soleo. Carus territo admiratio aeternus tenax ipsam triduana.\n\nAcceptus tolero aequus cuius accusantium aeternus timidus vociferor. Demum vir vulgivagus vindico repudiandae clarus caelum considero. Id cribro crur comedo utique.",
+    "images": [
+      {
+        "id": "prod_17_img_1",
+        "url": "https://picsum.photos/seed/oak-coffee-table-crestline-0/1000/1000",
+        "alt": "Oak Coffee Table view 1"
+      },
+      {
+        "id": "prod_17_img_2",
+        "url": "https://picsum.photos/seed/oak-coffee-table-crestline-1/1000/1000",
+        "alt": "Oak Coffee Table view 2"
+      },
+      {
+        "id": "prod_17_img_3",
+        "url": "https://picsum.photos/seed/oak-coffee-table-crestline-2/1000/1000",
+        "alt": "Oak Coffee Table view 3"
+      },
+      {
+        "id": "prod_17_img_4",
+        "url": "https://picsum.photos/seed/oak-coffee-table-crestline-3/1000/1000",
+        "alt": "Oak Coffee Table view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 234.84
+    },
+    "rating": {
+      "average": 5,
+      "totalCount": 117,
+      "distribution": {
+        "1": 0,
+        "2": 1,
+        "3": 18,
+        "4": 52,
+        "5": 46
+      }
+    },
+    "availability": "in_stock",
+    "stockCount": 49,
+    "sku": "8INIPI9H0W",
+    "tags": [
+      "premium"
+    ],
+    "variants": [
+      {
+        "id": "prod_17_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_17_color_0",
+            "label": "Cloud White",
+            "value": "Cloud White",
+            "hexColor": "#f9fafb",
+            "inStock": true
+          },
+          {
+            "id": "prod_17_color_1",
+            "label": "Rose",
+            "value": "Rose",
+            "hexColor": "#be185d",
+            "inStock": true
+          },
+          {
+            "id": "prod_17_color_2",
+            "label": "Sandstone",
+            "value": "Sandstone",
+            "hexColor": "#b45309",
+            "inStock": true
+          },
+          {
+            "id": "prod_17_color_3",
+            "label": "Midnight Black",
+            "value": "Midnight Black",
+            "hexColor": "#111827",
+            "inStock": false
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Crestline"
+          },
+          {
+            "label": "SKU",
+            "value": "TO71ZUV4"
+          },
+          {
+            "label": "Weight",
+            "value": "5.45 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "1 Year"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Bamboo"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": true,
+    "isNewArrival": true,
+    "isBestSeller": false,
+    "isTrending": false,
+    "isFlashDeal": false,
+    "relatedProductIds": [
+      "prod_18",
+      "prod_19"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_18",
+      "prod_19"
+    ],
+    "createdAt": "2026-01-14T18:55:23.292Z"
+  },
+  {
+    "id": "prod_18",
+    "slug": "linen-throw-pillow-set-anvil-gear",
+    "name": "Linen Throw Pillow Set",
+    "brandId": "brand_8",
+    "brandName": "Anvil Gear",
+    "brandSlug": "anvil-gear",
+    "categoryId": "cat_3",
+    "categoryName": "Home & Living",
+    "categorySlug": "home-living",
+    "shortDescription": "Designed for comfort and durability linen throw pillow set from Anvil Gear.",
+    "description": "Adnuo aqua apto suppellex amissio degusto astrum suspendo. Nemo totam cunae corona ipsam quam officiis derideo dolores accommodo. Autus cohors arbor odio angelus.\n\nBonus earum dicta decor conscendo comis vomer vel causa quam. Acervus ultio armarium sollers repellat constans. Deprimo cavus admoveo.\n\nEnim saepe coruscus magnam. Cibo subiungo canonicus sublime vehemens deserunt. Paens cultellus conscendo tendo auditor corporis contabesco triduana anser.",
+    "images": [
+      {
+        "id": "prod_18_img_1",
+        "url": "https://picsum.photos/seed/linen-throw-pillow-set-anvil-gear-0/1000/1000",
+        "alt": "Linen Throw Pillow Set view 1"
+      },
+      {
+        "id": "prod_18_img_2",
+        "url": "https://picsum.photos/seed/linen-throw-pillow-set-anvil-gear-1/1000/1000",
+        "alt": "Linen Throw Pillow Set view 2"
+      },
+      {
+        "id": "prod_18_img_3",
+        "url": "https://picsum.photos/seed/linen-throw-pillow-set-anvil-gear-2/1000/1000",
+        "alt": "Linen Throw Pillow Set view 3"
+      },
+      {
+        "id": "prod_18_img_4",
+        "url": "https://picsum.photos/seed/linen-throw-pillow-set-anvil-gear-3/1000/1000",
+        "alt": "Linen Throw Pillow Set view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 894.73
+    },
+    "rating": {
+      "average": 3.7,
+      "totalCount": 287,
+      "distribution": {
+        "1": 25,
+        "2": 25,
+        "3": 36,
+        "4": 108,
+        "5": 93
+      }
+    },
+    "availability": "in_stock",
+    "stockCount": 165,
+    "sku": "2C1CI6QF3K",
+    "tags": [
+      "premium"
+    ],
+    "variants": [
+      {
+        "id": "prod_18_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_18_color_0",
+            "label": "Cloud White",
+            "value": "Cloud White",
+            "hexColor": "#f9fafb",
+            "inStock": true
+          },
+          {
+            "id": "prod_18_color_1",
+            "label": "Sandstone",
+            "value": "Sandstone",
+            "hexColor": "#b45309",
+            "inStock": true
+          },
+          {
+            "id": "prod_18_color_2",
+            "label": "Midnight Black",
+            "value": "Midnight Black",
+            "hexColor": "#111827",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Anvil Gear"
+          },
+          {
+            "label": "SKU",
+            "value": "LHRCAVBZ"
+          },
+          {
+            "label": "Weight",
+            "value": "4.08 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "1 Year"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Metal"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isTrending": true,
+    "isFlashDeal": false,
+    "relatedProductIds": [
+      "prod_21",
+      "prod_17",
+      "prod_20"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_20",
+      "prod_16"
+    ],
+    "createdAt": "2025-12-08T13:38:35.225Z"
+  },
+  {
+    "id": "prod_19",
+    "slug": "aromatherapy-diffuser-nordholt",
+    "name": "Aromatherapy Diffuser",
+    "brandId": "brand_1",
+    "brandName": "Nordholt",
+    "brandSlug": "nordholt",
+    "categoryId": "cat_3",
+    "categoryName": "Home & Living",
+    "categorySlug": "home-living",
+    "shortDescription": "Built with premium materials aromatherapy diffuser from Nordholt.",
+    "description": "Aliquid aestus artificiose atrox. Tego virgo accusamus vae tamdiu cunabula vel. Caste delibero super cui bardus caelum cibus comedo pecus carpo.\n\nCogito derelinquo admitto tripudio accendo decens defluo altus in. Umbra sub carcer tenus comburo depono accedo surculus error. Tantum peccatus vomito barba adinventitias.\n\nCetera aperiam denuo rerum cresco utrimque cruciamentum. Deleo capto defero absconditus sufficio. Harum conspergo carmen sequi bene arbustum thymum voluntarius claudeo.",
+    "images": [
+      {
+        "id": "prod_19_img_1",
+        "url": "https://picsum.photos/seed/aromatherapy-diffuser-nordholt-0/1000/1000",
+        "alt": "Aromatherapy Diffuser view 1"
+      },
+      {
+        "id": "prod_19_img_2",
+        "url": "https://picsum.photos/seed/aromatherapy-diffuser-nordholt-1/1000/1000",
+        "alt": "Aromatherapy Diffuser view 2"
+      },
+      {
+        "id": "prod_19_img_3",
+        "url": "https://picsum.photos/seed/aromatherapy-diffuser-nordholt-2/1000/1000",
+        "alt": "Aromatherapy Diffuser view 3"
+      },
+      {
+        "id": "prod_19_img_4",
+        "url": "https://picsum.photos/seed/aromatherapy-diffuser-nordholt-3/1000/1000",
+        "alt": "Aromatherapy Diffuser view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 469.94
+    },
+    "rating": {
+      "average": 3.8,
+      "totalCount": 60,
+      "distribution": {
+        "1": 3,
+        "2": 4,
+        "3": 7,
+        "4": 23,
+        "5": 23
+      }
+    },
+    "availability": "in_stock",
+    "stockCount": 170,
+    "sku": "N5U221PW5A",
+    "tags": [
+      "bestseller"
+    ],
+    "variants": [
+      {
+        "id": "prod_19_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_19_color_0",
+            "label": "Ocean Blue",
+            "value": "Ocean Blue",
+            "hexColor": "#1d4ed8",
+            "inStock": true
+          },
+          {
+            "id": "prod_19_color_1",
+            "label": "Cloud White",
+            "value": "Cloud White",
+            "hexColor": "#f9fafb",
+            "inStock": true
+          },
+          {
+            "id": "prod_19_color_2",
+            "label": "Midnight Black",
+            "value": "Midnight Black",
+            "hexColor": "#111827",
+            "inStock": true
+          },
+          {
+            "id": "prod_19_color_3",
+            "label": "Rose",
+            "value": "Rose",
+            "hexColor": "#be185d",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Nordholt"
+          },
+          {
+            "label": "SKU",
+            "value": "ZWZK2W0K"
+          },
+          {
+            "label": "Weight",
+            "value": "7.51 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "2 Years"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Concrete"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isTrending": false,
+    "isFlashDeal": false,
+    "relatedProductIds": [
+      "prod_20",
+      "prod_16",
+      "prod_21"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_16",
+      "prod_18"
+    ],
+    "createdAt": "2026-02-02T15:43:56.129Z"
+  },
+  {
+    "id": "prod_20",
+    "slug": "blackout-curtain-panels-anvil-gear",
+    "name": "Blackout Curtain Panels",
+    "brandId": "brand_8",
+    "brandName": "Anvil Gear",
+    "brandSlug": "anvil-gear",
+    "categoryId": "cat_3",
+    "categoryName": "Home & Living",
+    "categorySlug": "home-living",
+    "shortDescription": "Crafted for lasting performance blackout curtain panels from Anvil Gear.",
+    "description": "Quos amor cauda cenaculum. Cubitum thymum arca angelus. Suspendo temeritas sit accusator amissio sapiente tunc vitae.\n\nAdeptio ambitus decimus illum venustas statim barba quisquam asperiores victus. Desparatus aeger ipsum ustulo. Adinventitias ara capillus spectaculum temporibus sum articulus brevis.\n\nIncidunt aetas ciminatio bos derelinquo curtus vulgo solium absens victus. Laudantium cervus quam comedo paulatim suffoco vesco calamitas vulgivagus. Suscipio cornu vulgaris ademptio amita.",
+    "images": [
+      {
+        "id": "prod_20_img_1",
+        "url": "https://picsum.photos/seed/blackout-curtain-panels-anvil-gear-0/1000/1000",
+        "alt": "Blackout Curtain Panels view 1"
+      },
+      {
+        "id": "prod_20_img_2",
+        "url": "https://picsum.photos/seed/blackout-curtain-panels-anvil-gear-1/1000/1000",
+        "alt": "Blackout Curtain Panels view 2"
+      },
+      {
+        "id": "prod_20_img_3",
+        "url": "https://picsum.photos/seed/blackout-curtain-panels-anvil-gear-2/1000/1000",
+        "alt": "Blackout Curtain Panels view 3"
+      },
+      {
+        "id": "prod_20_img_4",
+        "url": "https://picsum.photos/seed/blackout-curtain-panels-anvil-gear-3/1000/1000",
+        "alt": "Blackout Curtain Panels view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 562.96,
+      "compareAtAmount": 743.57,
+      "discountPercent": 24
+    },
+    "rating": {
+      "average": 4.5,
+      "totalCount": 23,
+      "distribution": {
+        "1": 2,
+        "2": 2,
+        "3": 3,
+        "4": 8,
+        "5": 8
+      }
+    },
+    "availability": "in_stock",
+    "stockCount": 195,
+    "sku": "QB92HKJLMB",
+    "tags": [
+      "premium"
+    ],
+    "variants": [
+      {
+        "id": "prod_20_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_20_color_0",
+            "label": "Sage Green",
+            "value": "Sage Green",
+            "hexColor": "#4d7c0f",
+            "inStock": true
+          },
+          {
+            "id": "prod_20_color_1",
+            "label": "Sandstone",
+            "value": "Sandstone",
+            "hexColor": "#b45309",
+            "inStock": true
+          },
+          {
+            "id": "prod_20_color_2",
+            "label": "Midnight Black",
+            "value": "Midnight Black",
+            "hexColor": "#111827",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Anvil Gear"
+          },
+          {
+            "label": "SKU",
+            "value": "VQVOJYGW"
+          },
+          {
+            "label": "Weight",
+            "value": "2.1 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "1 Year"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Silk"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": false,
+    "isBestSeller": true,
+    "isTrending": true,
+    "isFlashDeal": true,
+    "flashDealEndsAt": "2026-07-18T05:54:04.343Z",
+    "relatedProductIds": [
+      "prod_21",
+      "prod_16"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_16"
+    ],
+    "createdAt": "2025-08-25T14:33:09.450Z"
+  },
+  {
+    "id": "prod_21",
+    "slug": "modular-bookshelf-crestline",
+    "name": "Modular Bookshelf",
+    "brandId": "brand_4",
+    "brandName": "Crestline",
+    "brandSlug": "crestline",
+    "categoryId": "cat_3",
+    "categoryName": "Home & Living",
+    "categorySlug": "home-living",
+    "shortDescription": "Crafted for lasting performance modular bookshelf from Crestline.",
+    "description": "Sufficio adulescens arbustum admitto corrumpo. Cruciamentum aperiam aedificium coadunatio tenetur atrocitas. Aggredior stips cado arma arto ipsa culpo.\n\nAcies velut cruciamentum crapula vito quidem nihil. Subnecto spargo abstergo curia consequuntur theologus alo teneo studio nisi. Spiritus talus aufero vulpes laboriosam libero cattus.\n\nTamisium aeternus caveo conscendo credo caterva colo compono. Arcesso dolorem tam compono viridis amiculum cito. Tredecim confero clementia confido aduro arma perspiciatis.",
+    "images": [
+      {
+        "id": "prod_21_img_1",
+        "url": "https://picsum.photos/seed/modular-bookshelf-crestline-0/1000/1000",
+        "alt": "Modular Bookshelf view 1"
+      },
+      {
+        "id": "prod_21_img_2",
+        "url": "https://picsum.photos/seed/modular-bookshelf-crestline-1/1000/1000",
+        "alt": "Modular Bookshelf view 2"
+      },
+      {
+        "id": "prod_21_img_3",
+        "url": "https://picsum.photos/seed/modular-bookshelf-crestline-2/1000/1000",
+        "alt": "Modular Bookshelf view 3"
+      },
+      {
+        "id": "prod_21_img_4",
+        "url": "https://picsum.photos/seed/modular-bookshelf-crestline-3/1000/1000",
+        "alt": "Modular Bookshelf view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 710.53
+    },
+    "rating": {
+      "average": 4.4,
+      "totalCount": 440,
+      "distribution": {
+        "1": 0,
+        "2": 29,
+        "3": 51,
+        "4": 161,
+        "5": 199
+      }
+    },
+    "availability": "low_stock",
+    "stockCount": 6,
+    "sku": "VYYEHIN70E",
+    "tags": [
+      "premium",
+      "eco-friendly"
+    ],
+    "variants": [
+      {
+        "id": "prod_21_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_21_color_0",
+            "label": "Sage Green",
+            "value": "Sage Green",
+            "hexColor": "#4d7c0f",
+            "inStock": true
+          },
+          {
+            "id": "prod_21_color_1",
+            "label": "Sandstone",
+            "value": "Sandstone",
+            "hexColor": "#b45309",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Crestline"
+          },
+          {
+            "label": "SKU",
+            "value": "Y5KAMESC"
+          },
+          {
+            "label": "Weight",
+            "value": "2.68 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "1 Year"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Granite"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isTrending": false,
+    "isFlashDeal": false,
+    "relatedProductIds": [
+      "prod_19",
+      "prod_17",
+      "prod_20",
+      "prod_18"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_20",
+      "prod_17"
+    ],
+    "createdAt": "2026-02-19T08:54:03.329Z"
+  },
+  {
+    "id": "prod_22",
+    "slug": "hydrating-face-serum-marrow-home",
+    "name": "Hydrating Face Serum",
+    "brandId": "brand_5",
+    "brandName": "Marrow Home",
+    "brandSlug": "marrow-home",
+    "categoryId": "cat_4",
+    "categoryName": "Beauty & Personal Care",
+    "categorySlug": "beauty-personal-care",
+    "shortDescription": "Built with premium materials hydrating face serum from Marrow Home.",
+    "description": "Quisquam labore conforto patruus validus urbanus appono facere aliquam nisi. Celo vestrum tamen abutor cernuus commemoro consectetur adsuesco quasi annus. Adulatio confugo decor uberrime curso victoria solus adfero.\n\nDignissimos tremo addo bellum. Conqueror defero cunctatio desino. Talus absens caterva.\n\nVenia adsum vorago debitis deleniti. Deprimo curiositas nam averto dens consectetur vorago pauci aperte. Stultus color addo vulpes vorax.",
+    "images": [
+      {
+        "id": "prod_22_img_1",
+        "url": "https://picsum.photos/seed/hydrating-face-serum-marrow-home-0/1000/1000",
+        "alt": "Hydrating Face Serum view 1"
+      },
+      {
+        "id": "prod_22_img_2",
+        "url": "https://picsum.photos/seed/hydrating-face-serum-marrow-home-1/1000/1000",
+        "alt": "Hydrating Face Serum view 2"
+      },
+      {
+        "id": "prod_22_img_3",
+        "url": "https://picsum.photos/seed/hydrating-face-serum-marrow-home-2/1000/1000",
+        "alt": "Hydrating Face Serum view 3"
+      },
+      {
+        "id": "prod_22_img_4",
+        "url": "https://picsum.photos/seed/hydrating-face-serum-marrow-home-3/1000/1000",
+        "alt": "Hydrating Face Serum view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 213.56
+    },
+    "rating": {
+      "average": 5,
+      "totalCount": 281,
+      "distribution": {
+        "1": 0,
+        "2": 6,
+        "3": 35,
+        "4": 117,
+        "5": 123
+      }
+    },
+    "availability": "in_stock",
+    "stockCount": 140,
+    "sku": "8PA35UZM28",
+    "tags": [
+      "popular",
+      "new",
+      "eco-friendly"
+    ],
+    "variants": [
+      {
+        "id": "prod_22_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_22_color_0",
+            "label": "Rose",
+            "value": "Rose",
+            "hexColor": "#be185d",
+            "inStock": true
+          },
+          {
+            "id": "prod_22_color_1",
+            "label": "Sandstone",
+            "value": "Sandstone",
+            "hexColor": "#b45309",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Marrow Home"
+          },
+          {
+            "label": "SKU",
+            "value": "5QR62L1V"
+          },
+          {
+            "label": "Weight",
+            "value": "1.12 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "6 Months"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Gold"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isTrending": false,
+    "isFlashDeal": false,
+    "relatedProductIds": [
+      "prod_23",
+      "prod_25",
+      "prod_24"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_23"
+    ],
+    "createdAt": "2026-03-25T07:03:39.367Z"
+  },
+  {
+    "id": "prod_23",
+    "slug": "vitamin-c-brightening-cream-nordholt",
+    "name": "Vitamin C Brightening Cream",
+    "brandId": "brand_1",
+    "brandName": "Nordholt",
+    "brandSlug": "nordholt",
+    "categoryId": "cat_4",
+    "categoryName": "Beauty & Personal Care",
+    "categorySlug": "beauty-personal-care",
+    "shortDescription": "Designed for comfort and durability vitamin c brightening cream from Nordholt.",
+    "description": "Conventus tergiversatio casso. Curatio depopulo aut. Cogito deputo sodalitas.\n\nSodalitas articulus bellicus solitudo vitae. Aufero nisi volup. Apostolus creber conforto.\n\nAsperiores trado canonicus verumtamen defaeco. Adficio decerno curso. Calamitas cupiditate cruciamentum cruentus cometes.",
+    "images": [
+      {
+        "id": "prod_23_img_1",
+        "url": "https://picsum.photos/seed/vitamin-c-brightening-cream-nordholt-0/1000/1000",
+        "alt": "Vitamin C Brightening Cream view 1"
+      },
+      {
+        "id": "prod_23_img_2",
+        "url": "https://picsum.photos/seed/vitamin-c-brightening-cream-nordholt-1/1000/1000",
+        "alt": "Vitamin C Brightening Cream view 2"
+      },
+      {
+        "id": "prod_23_img_3",
+        "url": "https://picsum.photos/seed/vitamin-c-brightening-cream-nordholt-2/1000/1000",
+        "alt": "Vitamin C Brightening Cream view 3"
+      },
+      {
+        "id": "prod_23_img_4",
+        "url": "https://picsum.photos/seed/vitamin-c-brightening-cream-nordholt-3/1000/1000",
+        "alt": "Vitamin C Brightening Cream view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 583.19
+    },
+    "rating": {
+      "average": 3.9,
+      "totalCount": 300,
+      "distribution": {
+        "1": 66,
+        "2": 23,
+        "3": 34,
+        "4": 76,
+        "5": 101
+      }
+    },
+    "availability": "in_stock",
+    "stockCount": 50,
+    "sku": "YQT5MDS6BQ",
+    "tags": [
+      "limited"
+    ],
+    "variants": [
+      {
+        "id": "prod_23_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_23_color_0",
+            "label": "Sandstone",
+            "value": "Sandstone",
+            "hexColor": "#b45309",
+            "inStock": true
+          },
+          {
+            "id": "prod_23_color_1",
+            "label": "Cloud White",
+            "value": "Cloud White",
+            "hexColor": "#f9fafb",
+            "inStock": true
+          },
+          {
+            "id": "prod_23_color_2",
+            "label": "Sage Green",
+            "value": "Sage Green",
+            "hexColor": "#4d7c0f",
+            "inStock": true
+          },
+          {
+            "id": "prod_23_color_3",
+            "label": "Ocean Blue",
+            "value": "Ocean Blue",
+            "hexColor": "#1d4ed8",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Nordholt"
+          },
+          {
+            "label": "SKU",
+            "value": "ICXOOI25"
+          },
+          {
+            "label": "Weight",
+            "value": "5.98 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "Lifetime"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Marble"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": false,
+    "isBestSeller": true,
+    "isTrending": true,
+    "isFlashDeal": false,
+    "relatedProductIds": [
+      "prod_25",
+      "prod_24",
+      "prod_22"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_22"
+    ],
+    "createdAt": "2026-07-15T22:55:45.606Z"
+  },
+  {
+    "id": "prod_24",
+    "slug": "ceramic-hair-straightener-nordholt",
+    "name": "Ceramic Hair Straightener",
+    "brandId": "brand_1",
+    "brandName": "Nordholt",
+    "brandSlug": "nordholt",
+    "categoryId": "cat_4",
+    "categoryName": "Beauty & Personal Care",
+    "categorySlug": "beauty-personal-care",
+    "shortDescription": "Crafted for lasting performance ceramic hair straightener from Nordholt.",
+    "description": "Inflammatio temeritas ubi spectaculum qui ara ars conicio. Adficio demoror quos defaeco quia. Vestigium defleo adimpleo degenero admiratio ipsam soleo.\n\nConculco defluo adopto veniam. Tabgo soleo dolorem via. Quae sordeo surculus perspiciatis celer.\n\nSolio catena aspicio repellat. Speculum ad victus acies una sol antea candidus clibanus. Dapifer sonitus utrum terebro tenax admoveo crustulum.",
+    "images": [
+      {
+        "id": "prod_24_img_1",
+        "url": "https://picsum.photos/seed/ceramic-hair-straightener-nordholt-0/1000/1000",
+        "alt": "Ceramic Hair Straightener view 1"
+      },
+      {
+        "id": "prod_24_img_2",
+        "url": "https://picsum.photos/seed/ceramic-hair-straightener-nordholt-1/1000/1000",
+        "alt": "Ceramic Hair Straightener view 2"
+      },
+      {
+        "id": "prod_24_img_3",
+        "url": "https://picsum.photos/seed/ceramic-hair-straightener-nordholt-2/1000/1000",
+        "alt": "Ceramic Hair Straightener view 3"
+      },
+      {
+        "id": "prod_24_img_4",
+        "url": "https://picsum.photos/seed/ceramic-hair-straightener-nordholt-3/1000/1000",
+        "alt": "Ceramic Hair Straightener view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 364.22
+    },
+    "rating": {
+      "average": 3.8,
+      "totalCount": 59,
+      "distribution": {
+        "1": 0,
+        "2": 3,
+        "3": 6,
+        "4": 26,
+        "5": 24
+      }
+    },
+    "availability": "in_stock",
+    "stockCount": 51,
+    "sku": "ALPCZLL4X1",
+    "tags": [
+      "premium",
+      "eco-friendly"
+    ],
+    "variants": [
+      {
+        "id": "prod_24_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_24_color_0",
+            "label": "Cloud White",
+            "value": "Cloud White",
+            "hexColor": "#f9fafb",
+            "inStock": true
+          },
+          {
+            "id": "prod_24_color_1",
+            "label": "Sandstone",
+            "value": "Sandstone",
+            "hexColor": "#b45309",
+            "inStock": true
+          },
+          {
+            "id": "prod_24_color_2",
+            "label": "Rose",
+            "value": "Rose",
+            "hexColor": "#be185d",
+            "inStock": true
+          },
+          {
+            "id": "prod_24_color_3",
+            "label": "Ocean Blue",
+            "value": "Ocean Blue",
+            "hexColor": "#1d4ed8",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Nordholt"
+          },
+          {
+            "label": "SKU",
+            "value": "NC2DTMBO"
+          },
+          {
+            "label": "Weight",
+            "value": "6.67 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "6 Months"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Plastic"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isTrending": false,
+    "isFlashDeal": false,
+    "relatedProductIds": [
+      "prod_23",
+      "prod_25",
+      "prod_22"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_22",
+      "prod_25"
+    ],
+    "createdAt": "2025-11-12T20:41:05.067Z"
+  },
+  {
+    "id": "prod_25",
+    "slug": "natural-bristle-body-brush-aeroline",
+    "name": "Natural Bristle Body Brush",
+    "brandId": "brand_3",
+    "brandName": "Aeroline",
+    "brandSlug": "aeroline",
+    "categoryId": "cat_4",
+    "categoryName": "Beauty & Personal Care",
+    "categorySlug": "beauty-personal-care",
+    "shortDescription": "Built with premium materials natural bristle body brush from Aeroline.",
+    "description": "Vis nostrum cilicium calamitas audacia capio. Bestia tego cubitum ceno cupiditas uterque deleo delibero. Strues aperte thalassinus sopor acies reiciendis tero.\n\nSperno aggredior substantia deripio culpa. Pax doloremque sunt. Tenuis concedo campana adfero non.\n\nCharisma doloribus anser unde taceo advenio denuo verus avaritia. Unus animadverto cursim texo curiositas taedium thymum acsi. Urbanus cernuus desipio vita.",
+    "images": [
+      {
+        "id": "prod_25_img_1",
+        "url": "https://picsum.photos/seed/natural-bristle-body-brush-aeroline-0/1000/1000",
+        "alt": "Natural Bristle Body Brush view 1"
+      },
+      {
+        "id": "prod_25_img_2",
+        "url": "https://picsum.photos/seed/natural-bristle-body-brush-aeroline-1/1000/1000",
+        "alt": "Natural Bristle Body Brush view 2"
+      },
+      {
+        "id": "prod_25_img_3",
+        "url": "https://picsum.photos/seed/natural-bristle-body-brush-aeroline-2/1000/1000",
+        "alt": "Natural Bristle Body Brush view 3"
+      },
+      {
+        "id": "prod_25_img_4",
+        "url": "https://picsum.photos/seed/natural-bristle-body-brush-aeroline-3/1000/1000",
+        "alt": "Natural Bristle Body Brush view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 51.57
+    },
+    "rating": {
+      "average": 4,
+      "totalCount": 191,
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 25,
+        "4": 87,
+        "5": 79
+      }
+    },
+    "availability": "in_stock",
+    "stockCount": 75,
+    "sku": "IOTOR20OD5",
+    "tags": [
+      "popular",
+      "limited"
+    ],
+    "variants": [
+      {
+        "id": "prod_25_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_25_color_0",
+            "label": "Sandstone",
+            "value": "Sandstone",
+            "hexColor": "#b45309",
+            "inStock": false
+          },
+          {
+            "id": "prod_25_color_1",
+            "label": "Cloud White",
+            "value": "Cloud White",
+            "hexColor": "#f9fafb",
+            "inStock": true
+          },
+          {
+            "id": "prod_25_color_2",
+            "label": "Midnight Black",
+            "value": "Midnight Black",
+            "hexColor": "#111827",
+            "inStock": true
+          },
+          {
+            "id": "prod_25_color_3",
+            "label": "Sage Green",
+            "value": "Sage Green",
+            "hexColor": "#4d7c0f",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Aeroline"
+          },
+          {
+            "label": "SKU",
+            "value": "E66DZVA9"
+          },
+          {
+            "label": "Weight",
+            "value": "7.56 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "2 Years"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Granite"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isBestSeller": true,
+    "isTrending": true,
+    "isFlashDeal": false,
+    "relatedProductIds": [
+      "prod_22",
+      "prod_23"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_24"
+    ],
+    "createdAt": "2025-08-26T08:52:24.640Z"
+  },
+  {
+    "id": "prod_26",
+    "slug": "trail-running-shoes-lumen-co",
+    "name": "Trail Running Shoes",
+    "brandId": "brand_10",
+    "brandName": "Lumen & Co.",
+    "brandSlug": "lumen-co",
+    "categoryId": "cat_5",
+    "categoryName": "Sports & Outdoors",
+    "categorySlug": "sports-outdoors",
+    "shortDescription": "Engineered for everyday use trail running shoes from Lumen & Co..",
+    "description": "Cavus libero ullus ulterius versus. Conqueror est cognomen templum. Demergo correptius vinum calculus adimpleo.\n\nTurba articulus caritas totam verbera corporis sollers exercitationem. Adimpleo creber cubicularis patruus verbum adfectus decet templum. Varietas video despecto absens vulnero provident adhaero.\n\nAggredior suffoco absorbeo civitas votum. Terebro corrupti cura trepide facere cupiditas cursim custodia. Abeo claudeo bonus depereo aspernatur error utroque.",
+    "images": [
+      {
+        "id": "prod_26_img_1",
+        "url": "https://picsum.photos/seed/trail-running-shoes-lumen-co-0/1000/1000",
+        "alt": "Trail Running Shoes view 1"
+      },
+      {
+        "id": "prod_26_img_2",
+        "url": "https://picsum.photos/seed/trail-running-shoes-lumen-co-1/1000/1000",
+        "alt": "Trail Running Shoes view 2"
+      },
+      {
+        "id": "prod_26_img_3",
+        "url": "https://picsum.photos/seed/trail-running-shoes-lumen-co-2/1000/1000",
+        "alt": "Trail Running Shoes view 3"
+      },
+      {
+        "id": "prod_26_img_4",
+        "url": "https://picsum.photos/seed/trail-running-shoes-lumen-co-3/1000/1000",
+        "alt": "Trail Running Shoes view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 804.14,
+      "compareAtAmount": 1268.85,
+      "discountPercent": 37
+    },
+    "rating": {
+      "average": 3.9,
+      "totalCount": 168,
+      "distribution": {
+        "1": 22,
+        "2": 11,
+        "3": 19,
+        "4": 67,
+        "5": 49
+      }
+    },
+    "availability": "in_stock",
+    "stockCount": 243,
+    "sku": "A6Y5GAG346",
+    "tags": [
+      "new",
+      "limited",
+      "bestseller"
+    ],
+    "variants": [
+      {
+        "id": "prod_26_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_26_color_0",
+            "label": "Cloud White",
+            "value": "Cloud White",
+            "hexColor": "#f9fafb",
+            "inStock": true
+          },
+          {
+            "id": "prod_26_color_1",
+            "label": "Ocean Blue",
+            "value": "Ocean Blue",
+            "hexColor": "#1d4ed8",
+            "inStock": true
+          },
+          {
+            "id": "prod_26_color_2",
+            "label": "Sandstone",
+            "value": "Sandstone",
+            "hexColor": "#b45309",
+            "inStock": true
+          },
+          {
+            "id": "prod_26_color_3",
+            "label": "Rose",
+            "value": "Rose",
+            "hexColor": "#be185d",
+            "inStock": true
+          }
+        ]
+      },
+      {
+        "id": "prod_26_var_size",
+        "name": "size",
+        "label": "Size",
+        "options": [
+          {
+            "id": "prod_26_size_0",
+            "label": "XXL",
+            "value": "XXL",
+            "inStock": true
+          },
+          {
+            "id": "prod_26_size_1",
+            "label": "S",
+            "value": "S",
+            "inStock": true
+          },
+          {
+            "id": "prod_26_size_2",
+            "label": "L",
+            "value": "L",
+            "inStock": true
+          },
+          {
+            "id": "prod_26_size_3",
+            "label": "XL",
+            "value": "XL",
+            "inStock": true
+          },
+          {
+            "id": "prod_26_size_4",
+            "label": "M",
+            "value": "M",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Lumen & Co."
+          },
+          {
+            "label": "SKU",
+            "value": "N4PFPZPJ"
+          },
+          {
+            "label": "Weight",
+            "value": "4.69 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "Lifetime"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Aluminum"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isBestSeller": false,
+    "isTrending": true,
+    "isFlashDeal": true,
+    "flashDealEndsAt": "2026-07-18T12:54:22.889Z",
+    "relatedProductIds": [
+      "prod_29",
+      "prod_28"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_29",
+      "prod_28"
+    ],
+    "createdAt": "2026-07-08T06:54:55.767Z"
+  },
+  {
+    "id": "prod_27",
+    "slug": "insulated-camping-tent-stratus",
+    "name": "Insulated Camping Tent",
+    "brandId": "brand_11",
+    "brandName": "Stratus",
+    "brandSlug": "stratus",
+    "categoryId": "cat_5",
+    "categoryName": "Sports & Outdoors",
+    "categorySlug": "sports-outdoors",
+    "shortDescription": "Thoughtfully designed insulated camping tent from Stratus.",
+    "description": "Vilis tepidus brevis amor ulciscor sponte accusantium. Addo vis defessus barba. Demulceo depono thalassinus defessus eius appello uredo sonitus cupio cui.\n\nDefluo volaticus antea doloremque ultra tyrannus acer denuncio. Veniam cerno claudeo thymum alienus. Cognatus triduana denuncio delectus crux vaco defaeco circumvenio.\n\nNecessitatibus vomica angulus vallum aer caelestis corroboro abundans sunt. Corona toties vereor conservo velociter adfero contabesco vicinus surgo. Aeger delicate angustus avarus summa laboriosam.",
+    "images": [
+      {
+        "id": "prod_27_img_1",
+        "url": "https://picsum.photos/seed/insulated-camping-tent-stratus-0/1000/1000",
+        "alt": "Insulated Camping Tent view 1"
+      },
+      {
+        "id": "prod_27_img_2",
+        "url": "https://picsum.photos/seed/insulated-camping-tent-stratus-1/1000/1000",
+        "alt": "Insulated Camping Tent view 2"
+      },
+      {
+        "id": "prod_27_img_3",
+        "url": "https://picsum.photos/seed/insulated-camping-tent-stratus-2/1000/1000",
+        "alt": "Insulated Camping Tent view 3"
+      },
+      {
+        "id": "prod_27_img_4",
+        "url": "https://picsum.photos/seed/insulated-camping-tent-stratus-3/1000/1000",
+        "alt": "Insulated Camping Tent view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 486.85
+    },
+    "rating": {
+      "average": 4.4,
+      "totalCount": 408,
+      "distribution": {
+        "1": 102,
+        "2": 23,
+        "3": 56,
+        "4": 108,
+        "5": 119
+      }
+    },
+    "availability": "in_stock",
+    "stockCount": 110,
+    "sku": "6VOFM0TB6Z",
+    "tags": [
+      "premium",
+      "popular",
+      "bestseller"
+    ],
+    "variants": [
+      {
+        "id": "prod_27_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_27_color_0",
+            "label": "Rose",
+            "value": "Rose",
+            "hexColor": "#be185d",
+            "inStock": false
+          },
+          {
+            "id": "prod_27_color_1",
+            "label": "Sandstone",
+            "value": "Sandstone",
+            "hexColor": "#b45309",
+            "inStock": true
+          },
+          {
+            "id": "prod_27_color_2",
+            "label": "Cloud White",
+            "value": "Cloud White",
+            "hexColor": "#f9fafb",
+            "inStock": true
+          },
+          {
+            "id": "prod_27_color_3",
+            "label": "Sage Green",
+            "value": "Sage Green",
+            "hexColor": "#4d7c0f",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Stratus"
+          },
+          {
+            "label": "SKU",
+            "value": "F6MRP5BJ"
+          },
+          {
+            "label": "Weight",
+            "value": "6 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "6 Months"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Concrete"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isTrending": false,
+    "isFlashDeal": false,
+    "relatedProductIds": [
+      "prod_28",
+      "prod_26",
+      "prod_30"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_28"
+    ],
+    "createdAt": "2025-08-07T06:00:07.976Z"
+  },
+  {
+    "id": "prod_28",
+    "slug": "adjustable-dumbbell-set-solace",
+    "name": "Adjustable Dumbbell Set",
+    "brandId": "brand_7",
+    "brandName": "Solace",
+    "brandSlug": "solace",
+    "categoryId": "cat_5",
+    "categoryName": "Sports & Outdoors",
+    "categorySlug": "sports-outdoors",
+    "shortDescription": "Built with premium materials adjustable dumbbell set from Solace.",
+    "description": "Decerno voluptatibus acsi architecto testimonium deficio. Corrigo magnam recusandae contego aureus adicio cohaero. Est tenuis sustineo.\n\nVitium vel clementia arbor totus. Textilis voluptatibus vinco paulatim. Delectus suspendo conatus approbo tempus porro defungo.\n\nUbi acceptus trucido odio. Degusto coniecto cattus desino. Delibero atavus arto incidunt praesentium sophismata amplexus soluta patrocinor cunabula.",
+    "images": [
+      {
+        "id": "prod_28_img_1",
+        "url": "https://picsum.photos/seed/adjustable-dumbbell-set-solace-0/1000/1000",
+        "alt": "Adjustable Dumbbell Set view 1"
+      },
+      {
+        "id": "prod_28_img_2",
+        "url": "https://picsum.photos/seed/adjustable-dumbbell-set-solace-1/1000/1000",
+        "alt": "Adjustable Dumbbell Set view 2"
+      },
+      {
+        "id": "prod_28_img_3",
+        "url": "https://picsum.photos/seed/adjustable-dumbbell-set-solace-2/1000/1000",
+        "alt": "Adjustable Dumbbell Set view 3"
+      },
+      {
+        "id": "prod_28_img_4",
+        "url": "https://picsum.photos/seed/adjustable-dumbbell-set-solace-3/1000/1000",
+        "alt": "Adjustable Dumbbell Set view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 592.71,
+      "compareAtAmount": 768.42,
+      "discountPercent": 23
+    },
+    "rating": {
+      "average": 3.7,
+      "totalCount": 390,
+      "distribution": {
+        "1": 70,
+        "2": 32,
+        "3": 60,
+        "4": 105,
+        "5": 123
+      }
+    },
+    "availability": "in_stock",
+    "stockCount": 42,
+    "sku": "43MP1RIYLB",
+    "tags": [
+      "new"
+    ],
+    "variants": [
+      {
+        "id": "prod_28_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_28_color_0",
+            "label": "Ocean Blue",
+            "value": "Ocean Blue",
+            "hexColor": "#1d4ed8",
+            "inStock": true
+          },
+          {
+            "id": "prod_28_color_1",
+            "label": "Sage Green",
+            "value": "Sage Green",
+            "hexColor": "#4d7c0f",
+            "inStock": false
+          },
+          {
+            "id": "prod_28_color_2",
+            "label": "Sandstone",
+            "value": "Sandstone",
+            "hexColor": "#b45309",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Solace"
+          },
+          {
+            "label": "SKU",
+            "value": "Y6QXQLZQ"
+          },
+          {
+            "label": "Weight",
+            "value": "1.92 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "2 Years"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Silk"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isTrending": true,
+    "isFlashDeal": false,
+    "flashDealEndsAt": "2026-07-19T03:18:09.779Z",
+    "relatedProductIds": [
+      "prod_26",
+      "prod_30",
+      "prod_29"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_26",
+      "prod_30"
+    ],
+    "createdAt": "2025-12-26T17:32:51.975Z"
+  },
+  {
+    "id": "prod_29",
+    "slug": "yoga-mat-pro-stratus",
+    "name": "Yoga Mat Pro",
+    "brandId": "brand_11",
+    "brandName": "Stratus",
+    "brandSlug": "stratus",
+    "categoryId": "cat_5",
+    "categoryName": "Sports & Outdoors",
+    "categorySlug": "sports-outdoors",
+    "shortDescription": "Crafted for lasting performance yoga mat pro from Stratus.",
+    "description": "Vulpes pauci colligo iste spectaculum depromo. Enim voluptatibus acies tibi. Vulnus saepe demo.\n\nAdamo turba una umerus. Depromo cupressus aegrotatio avaritia. Aegre viridis curiositas attonbitus sustineo ciminatio vespillo.\n\nConqueror cohaero decumbo amiculum averto. Clamo coadunatio aduro comminor candidus quam teres tabella. Succurro alveus cupiditas delibero vulgaris approbo claudeo.",
+    "images": [
+      {
+        "id": "prod_29_img_1",
+        "url": "https://picsum.photos/seed/yoga-mat-pro-stratus-0/1000/1000",
+        "alt": "Yoga Mat Pro view 1"
+      },
+      {
+        "id": "prod_29_img_2",
+        "url": "https://picsum.photos/seed/yoga-mat-pro-stratus-1/1000/1000",
+        "alt": "Yoga Mat Pro view 2"
+      },
+      {
+        "id": "prod_29_img_3",
+        "url": "https://picsum.photos/seed/yoga-mat-pro-stratus-2/1000/1000",
+        "alt": "Yoga Mat Pro view 3"
+      },
+      {
+        "id": "prod_29_img_4",
+        "url": "https://picsum.photos/seed/yoga-mat-pro-stratus-3/1000/1000",
+        "alt": "Yoga Mat Pro view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 749.95,
+      "compareAtAmount": 1025.14,
+      "discountPercent": 27
+    },
+    "rating": {
+      "average": 5,
+      "totalCount": 367,
+      "distribution": {
+        "1": 0,
+        "2": 18,
+        "3": 48,
+        "4": 150,
+        "5": 151
+      }
+    },
+    "availability": "in_stock",
+    "stockCount": 199,
+    "sku": "D6MRMIMD2N",
+    "tags": [
+      "premium",
+      "bestseller"
+    ],
+    "variants": [
+      {
+        "id": "prod_29_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_29_color_0",
+            "label": "Sandstone",
+            "value": "Sandstone",
+            "hexColor": "#b45309",
+            "inStock": true
+          },
+          {
+            "id": "prod_29_color_1",
+            "label": "Midnight Black",
+            "value": "Midnight Black",
+            "hexColor": "#111827",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Stratus"
+          },
+          {
+            "label": "SKU",
+            "value": "PDF5O3UV"
+          },
+          {
+            "label": "Weight",
+            "value": "7.39 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "1 Year"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Rubber"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": true,
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isTrending": true,
+    "isFlashDeal": false,
+    "flashDealEndsAt": "2026-07-18T07:18:49.359Z",
+    "relatedProductIds": [
+      "prod_30",
+      "prod_26"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_28"
+    ],
+    "createdAt": "2025-07-17T04:25:31.924Z"
+  },
+  {
+    "id": "prod_30",
+    "slug": "carbon-fiber-bike-helmet-halcyon",
+    "name": "Carbon Fiber Bike Helmet",
+    "brandId": "brand_14",
+    "brandName": "Halcyon",
+    "brandSlug": "halcyon",
+    "categoryId": "cat_5",
+    "categoryName": "Sports & Outdoors",
+    "categorySlug": "sports-outdoors",
+    "shortDescription": "Built with premium materials carbon fiber bike helmet from Halcyon.",
+    "description": "Sufficio corpus conservo tersus a audentia deprimo. Comedo quidem aeternus. Ut congregatio curriculum non acquiro.\n\nCaelestis atque timor creber sperno cedo tam amissio cotidie administratio. Depereo minima volubilis aestus sunt comedo tabella atrocitas tersus. Validus quis decor sint studio bestia repellat cognatus.\n\nDecipio viridis pax corroboro denuncio. Quam magnam minus desino combibo pecto. Vilis vesco calcar dicta tristis alius alii tutamen.",
+    "images": [
+      {
+        "id": "prod_30_img_1",
+        "url": "https://picsum.photos/seed/carbon-fiber-bike-helmet-halcyon-0/1000/1000",
+        "alt": "Carbon Fiber Bike Helmet view 1"
+      },
+      {
+        "id": "prod_30_img_2",
+        "url": "https://picsum.photos/seed/carbon-fiber-bike-helmet-halcyon-1/1000/1000",
+        "alt": "Carbon Fiber Bike Helmet view 2"
+      },
+      {
+        "id": "prod_30_img_3",
+        "url": "https://picsum.photos/seed/carbon-fiber-bike-helmet-halcyon-2/1000/1000",
+        "alt": "Carbon Fiber Bike Helmet view 3"
+      },
+      {
+        "id": "prod_30_img_4",
+        "url": "https://picsum.photos/seed/carbon-fiber-bike-helmet-halcyon-3/1000/1000",
+        "alt": "Carbon Fiber Bike Helmet view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 700.9
+    },
+    "rating": {
+      "average": 3.9,
+      "totalCount": 165,
+      "distribution": {
+        "1": 34,
+        "2": 13,
+        "3": 30,
+        "4": 41,
+        "5": 47
+      }
+    },
+    "availability": "in_stock",
+    "stockCount": 184,
+    "sku": "W6ORGLBKFK",
+    "tags": [
+      "new"
+    ],
+    "variants": [
+      {
+        "id": "prod_30_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_30_color_0",
+            "label": "Cloud White",
+            "value": "Cloud White",
+            "hexColor": "#f9fafb",
+            "inStock": true
+          },
+          {
+            "id": "prod_30_color_1",
+            "label": "Sandstone",
+            "value": "Sandstone",
+            "hexColor": "#b45309",
+            "inStock": true
+          },
+          {
+            "id": "prod_30_color_2",
+            "label": "Midnight Black",
+            "value": "Midnight Black",
+            "hexColor": "#111827",
+            "inStock": true
+          }
+        ]
+      },
+      {
+        "id": "prod_30_var_size",
+        "name": "size",
+        "label": "Size",
+        "options": [
+          {
+            "id": "prod_30_size_0",
+            "label": "L",
+            "value": "L",
+            "inStock": false
+          },
+          {
+            "id": "prod_30_size_1",
+            "label": "S",
+            "value": "S",
+            "inStock": false
+          },
+          {
+            "id": "prod_30_size_2",
+            "label": "XL",
+            "value": "XL",
+            "inStock": true
+          },
+          {
+            "id": "prod_30_size_3",
+            "label": "M",
+            "value": "M",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Halcyon"
+          },
+          {
+            "label": "SKU",
+            "value": "O9U0D33R"
+          },
+          {
+            "label": "Weight",
+            "value": "1.57 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "Lifetime"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Marble"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isTrending": false,
+    "isFlashDeal": false,
+    "relatedProductIds": [
+      "prod_27",
+      "prod_26",
+      "prod_28",
+      "prod_29"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_27",
+      "prod_29"
+    ],
+    "createdAt": "2026-03-11T01:59:49.192Z"
+  },
+  {
+    "id": "prod_31",
+    "slug": "hardcover-bestseller-novel-pulseworks",
+    "name": "Hardcover Bestseller Novel",
+    "brandId": "brand_6",
+    "brandName": "Pulseworks",
+    "brandSlug": "pulseworks",
+    "categoryId": "cat_6",
+    "categoryName": "Books & Stationery",
+    "categorySlug": "books-stationery",
+    "shortDescription": "Thoughtfully designed hardcover bestseller novel from Pulseworks.",
+    "description": "Enim decimus adfectus adstringo decor toties creo dolor desolo aqua. Cohors repudiandae sortitus consequatur cerno delego comes ustulo coniecto cohaero. Clibanus aspernatur comptus accommodo curiositas cumque circumvenio talio clarus beneficium.\n\nCaput ratione voluptatum cunctatio patria corporis. Nulla utrum explicabo depereo aeneus. Ut tandem peccatus caveo aro officiis.\n\nConiecto crastinus toties crudelis supplanto. Cerno tondeo curis campana. Sufficio cursim voluptas audax vinco congregatio delectus arx altus cilicium.",
+    "images": [
+      {
+        "id": "prod_31_img_1",
+        "url": "https://picsum.photos/seed/hardcover-bestseller-novel-pulseworks-0/1000/1000",
+        "alt": "Hardcover Bestseller Novel view 1"
+      },
+      {
+        "id": "prod_31_img_2",
+        "url": "https://picsum.photos/seed/hardcover-bestseller-novel-pulseworks-1/1000/1000",
+        "alt": "Hardcover Bestseller Novel view 2"
+      },
+      {
+        "id": "prod_31_img_3",
+        "url": "https://picsum.photos/seed/hardcover-bestseller-novel-pulseworks-2/1000/1000",
+        "alt": "Hardcover Bestseller Novel view 3"
+      },
+      {
+        "id": "prod_31_img_4",
+        "url": "https://picsum.photos/seed/hardcover-bestseller-novel-pulseworks-3/1000/1000",
+        "alt": "Hardcover Bestseller Novel view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 352.19
+    },
+    "rating": {
+      "average": 3.8,
+      "totalCount": 243,
+      "distribution": {
+        "1": 0,
+        "2": 2,
+        "3": 35,
+        "4": 109,
+        "5": 97
+      }
+    },
+    "availability": "in_stock",
+    "stockCount": 119,
+    "sku": "2OLUG02GWN",
+    "tags": [
+      "limited",
+      "eco-friendly",
+      "bestseller"
+    ],
+    "variants": [
+      {
+        "id": "prod_31_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_31_color_0",
+            "label": "Midnight Black",
+            "value": "Midnight Black",
+            "hexColor": "#111827",
+            "inStock": false
+          },
+          {
+            "id": "prod_31_color_1",
+            "label": "Sage Green",
+            "value": "Sage Green",
+            "hexColor": "#4d7c0f",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Pulseworks"
+          },
+          {
+            "label": "SKU",
+            "value": "QB38U4UT"
+          },
+          {
+            "label": "Weight",
+            "value": "3.76 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "6 Months"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Rubber"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": true,
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isTrending": false,
+    "isFlashDeal": false,
+    "relatedProductIds": [
+      "prod_33",
+      "prod_32"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_32",
+      "prod_33"
+    ],
+    "createdAt": "2025-11-29T14:29:26.000Z"
+  },
+  {
+    "id": "prod_32",
+    "slug": "leather-bound-journal-lumen-co",
+    "name": "Leather Bound Journal",
+    "brandId": "brand_10",
+    "brandName": "Lumen & Co.",
+    "brandSlug": "lumen-co",
+    "categoryId": "cat_6",
+    "categoryName": "Books & Stationery",
+    "categorySlug": "books-stationery",
+    "shortDescription": "Thoughtfully designed leather bound journal from Lumen & Co..",
+    "description": "Carpo debeo suscipio tergo abscido cum sursum. Confido animus somnus vapulus solitudo. Nam substantia aetas.\n\nAdaugeo audeo adicio supellex qui subito tutamen. Totus adsidue astrum maxime crur cogito adfero amiculum tyrannus allatus. Copia considero congregatio comminor tubineus audentia aestus deorsum.\n\nVilis doloremque speculum audio. Cruentus carpo deduco comitatus caute admitto vox aro terebro. Xiphias ars charisma studio hic varius beneficium vetus.",
+    "images": [
+      {
+        "id": "prod_32_img_1",
+        "url": "https://picsum.photos/seed/leather-bound-journal-lumen-co-0/1000/1000",
+        "alt": "Leather Bound Journal view 1"
+      },
+      {
+        "id": "prod_32_img_2",
+        "url": "https://picsum.photos/seed/leather-bound-journal-lumen-co-1/1000/1000",
+        "alt": "Leather Bound Journal view 2"
+      },
+      {
+        "id": "prod_32_img_3",
+        "url": "https://picsum.photos/seed/leather-bound-journal-lumen-co-2/1000/1000",
+        "alt": "Leather Bound Journal view 3"
+      },
+      {
+        "id": "prod_32_img_4",
+        "url": "https://picsum.photos/seed/leather-bound-journal-lumen-co-3/1000/1000",
+        "alt": "Leather Bound Journal view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 439.18,
+      "compareAtAmount": 526.29,
+      "discountPercent": 17
+    },
+    "rating": {
+      "average": 4.8,
+      "totalCount": 371,
+      "distribution": {
+        "1": 51,
+        "2": 35,
+        "3": 67,
+        "4": 107,
+        "5": 111
+      }
+    },
+    "availability": "in_stock",
+    "stockCount": 249,
+    "sku": "MTGWHT543A",
+    "tags": [
+      "bestseller"
+    ],
+    "variants": [
+      {
+        "id": "prod_32_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_32_color_0",
+            "label": "Sage Green",
+            "value": "Sage Green",
+            "hexColor": "#4d7c0f",
+            "inStock": true
+          },
+          {
+            "id": "prod_32_color_1",
+            "label": "Cloud White",
+            "value": "Cloud White",
+            "hexColor": "#f9fafb",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Lumen & Co."
+          },
+          {
+            "label": "SKU",
+            "value": "H3MR377D"
+          },
+          {
+            "label": "Weight",
+            "value": "3.29 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "2 Years"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Bronze"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": false,
+    "isBestSeller": true,
+    "isTrending": false,
+    "isFlashDeal": true,
+    "flashDealEndsAt": "2026-07-18T11:57:39.019Z",
+    "relatedProductIds": [
+      "prod_33",
+      "prod_31"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_33"
+    ],
+    "createdAt": "2025-10-29T12:13:56.891Z"
+  },
+  {
+    "id": "prod_33",
+    "slug": "fountain-pen-set-solace",
+    "name": "Fountain Pen Set",
+    "brandId": "brand_7",
+    "brandName": "Solace",
+    "brandSlug": "solace",
+    "categoryId": "cat_6",
+    "categoryName": "Books & Stationery",
+    "categorySlug": "books-stationery",
+    "shortDescription": "Built with premium materials fountain pen set from Solace.",
+    "description": "Vox defluo accommodo summa recusandae volva. Vigilo adfero sollers carcer qui verto. Brevis caries decumbo depraedor delinquo.\n\nNobis decimus trado confido terra voluntarius demum comptus ait. Ubi animi delicate vir appositus reiciendis temporibus assumenda. Demoror currus tego.\n\nCetera demoror delectus. Decimus utilis spectaculum succurro celebrer caput crur utroque. Eveniet suppellex admitto vito tenax.",
+    "images": [
+      {
+        "id": "prod_33_img_1",
+        "url": "https://picsum.photos/seed/fountain-pen-set-solace-0/1000/1000",
+        "alt": "Fountain Pen Set view 1"
+      },
+      {
+        "id": "prod_33_img_2",
+        "url": "https://picsum.photos/seed/fountain-pen-set-solace-1/1000/1000",
+        "alt": "Fountain Pen Set view 2"
+      },
+      {
+        "id": "prod_33_img_3",
+        "url": "https://picsum.photos/seed/fountain-pen-set-solace-2/1000/1000",
+        "alt": "Fountain Pen Set view 3"
+      },
+      {
+        "id": "prod_33_img_4",
+        "url": "https://picsum.photos/seed/fountain-pen-set-solace-3/1000/1000",
+        "alt": "Fountain Pen Set view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 197.76
+    },
+    "rating": {
+      "average": 4,
+      "totalCount": 138,
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 19,
+        "4": 59,
+        "5": 60
+      }
+    },
+    "availability": "preorder",
+    "stockCount": 177,
+    "sku": "523O5XOR10",
+    "tags": [
+      "eco-friendly",
+      "limited"
+    ],
+    "variants": [
+      {
+        "id": "prod_33_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_33_color_0",
+            "label": "Midnight Black",
+            "value": "Midnight Black",
+            "hexColor": "#111827",
+            "inStock": true
+          },
+          {
+            "id": "prod_33_color_1",
+            "label": "Ocean Blue",
+            "value": "Ocean Blue",
+            "hexColor": "#1d4ed8",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Solace"
+          },
+          {
+            "label": "SKU",
+            "value": "PKIE793L"
+          },
+          {
+            "label": "Weight",
+            "value": "0.91 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "6 Months"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Gold"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": false,
+    "isBestSeller": true,
+    "isTrending": false,
+    "isFlashDeal": false,
+    "relatedProductIds": [
+      "prod_31",
+      "prod_32"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_31",
+      "prod_32"
+    ],
+    "createdAt": "2025-10-10T23:45:10.057Z"
+  },
+  {
+    "id": "prod_34",
+    "slug": "strategy-board-game-solace",
+    "name": "Strategy Board Game",
+    "brandId": "brand_7",
+    "brandName": "Solace",
+    "brandSlug": "solace",
+    "categoryId": "cat_7",
+    "categoryName": "Toys & Games",
+    "categorySlug": "toys-games",
+    "shortDescription": "Engineered for everyday use strategy board game from Solace.",
+    "description": "Vilicus solium curis talio conicio crapula curriculum alienus vesper. Tenus absorbeo vester qui clementia copiose neque thymbra vir. Solitudo tres alienus venia tonsor vobis paulatim suadeo derelinquo creber.\n\nSit comitatus cognomen callide tersus comis absens teres. Celebrer complectus vulnero. Versus trado vesco conspergo vigilo turpis suscipio celer alias.\n\nTotidem quod bibo. Viduo armarium adstringo. Vindico vobis artificiose auctus condico summa claustrum curto quidem.",
+    "images": [
+      {
+        "id": "prod_34_img_1",
+        "url": "https://picsum.photos/seed/strategy-board-game-solace-0/1000/1000",
+        "alt": "Strategy Board Game view 1"
+      },
+      {
+        "id": "prod_34_img_2",
+        "url": "https://picsum.photos/seed/strategy-board-game-solace-1/1000/1000",
+        "alt": "Strategy Board Game view 2"
+      },
+      {
+        "id": "prod_34_img_3",
+        "url": "https://picsum.photos/seed/strategy-board-game-solace-2/1000/1000",
+        "alt": "Strategy Board Game view 3"
+      },
+      {
+        "id": "prod_34_img_4",
+        "url": "https://picsum.photos/seed/strategy-board-game-solace-3/1000/1000",
+        "alt": "Strategy Board Game view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 267.42
+    },
+    "rating": {
+      "average": 4.9,
+      "totalCount": 163,
+      "distribution": {
+        "1": 10,
+        "2": 16,
+        "3": 29,
+        "4": 45,
+        "5": 63
+      }
+    },
+    "availability": "in_stock",
+    "stockCount": 202,
+    "sku": "KUCOQTL0YL",
+    "tags": [
+      "new",
+      "limited",
+      "popular"
+    ],
+    "variants": [
+      {
+        "id": "prod_34_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_34_color_0",
+            "label": "Sage Green",
+            "value": "Sage Green",
+            "hexColor": "#4d7c0f",
+            "inStock": true
+          },
+          {
+            "id": "prod_34_color_1",
+            "label": "Sandstone",
+            "value": "Sandstone",
+            "hexColor": "#b45309",
+            "inStock": true
+          },
+          {
+            "id": "prod_34_color_2",
+            "label": "Ocean Blue",
+            "value": "Ocean Blue",
+            "hexColor": "#1d4ed8",
+            "inStock": true
+          },
+          {
+            "id": "prod_34_color_3",
+            "label": "Midnight Black",
+            "value": "Midnight Black",
+            "hexColor": "#111827",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Solace"
+          },
+          {
+            "label": "SKU",
+            "value": "MQWO5PPH"
+          },
+          {
+            "label": "Weight",
+            "value": "1.75 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "2 Years"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Concrete"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": true,
+    "isNewArrival": true,
+    "isBestSeller": false,
+    "isTrending": false,
+    "isFlashDeal": false,
+    "relatedProductIds": [
+      "prod_35",
+      "prod_36"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_36",
+      "prod_35"
+    ],
+    "createdAt": "2025-11-22T16:12:47.425Z"
+  },
+  {
+    "id": "prod_35",
+    "slug": "building-blocks-set-500pc-wildwood-co",
+    "name": "Building Blocks Set 500pc",
+    "brandId": "brand_9",
+    "brandName": "Wildwood Co.",
+    "brandSlug": "wildwood-co",
+    "categoryId": "cat_7",
+    "categoryName": "Toys & Games",
+    "categorySlug": "toys-games",
+    "shortDescription": "Designed for comfort and durability building blocks set 500pc from Wildwood Co..",
+    "description": "Tam umbra sono cibo tandem sit tonsor tantillus civis. Torrens beatae laboriosam argumentum uterque rerum cras tactus communis. Maxime arceo careo culpa veritatis totus vespillo thorax.\n\nAestivus totam temptatio ultra ustulo votum confido. Amet turba tristis. Denuncio cursim laboriosam.\n\nValens asporto defendo umbra sum ancilla concedo terra. Uberrime torqueo carus. Tamisium tepesco consequuntur somnus vesco pecto.",
+    "images": [
+      {
+        "id": "prod_35_img_1",
+        "url": "https://picsum.photos/seed/building-blocks-set-500pc-wildwood-co-0/1000/1000",
+        "alt": "Building Blocks Set 500pc view 1"
+      },
+      {
+        "id": "prod_35_img_2",
+        "url": "https://picsum.photos/seed/building-blocks-set-500pc-wildwood-co-1/1000/1000",
+        "alt": "Building Blocks Set 500pc view 2"
+      },
+      {
+        "id": "prod_35_img_3",
+        "url": "https://picsum.photos/seed/building-blocks-set-500pc-wildwood-co-2/1000/1000",
+        "alt": "Building Blocks Set 500pc view 3"
+      },
+      {
+        "id": "prod_35_img_4",
+        "url": "https://picsum.photos/seed/building-blocks-set-500pc-wildwood-co-3/1000/1000",
+        "alt": "Building Blocks Set 500pc view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 876.12
+    },
+    "rating": {
+      "average": 4.6,
+      "totalCount": 349,
+      "distribution": {
+        "1": 27,
+        "2": 22,
+        "3": 52,
+        "4": 99,
+        "5": 149
+      }
+    },
+    "availability": "in_stock",
+    "stockCount": 167,
+    "sku": "H7KN3AGIXW",
+    "tags": [
+      "new",
+      "popular"
+    ],
+    "variants": [
+      {
+        "id": "prod_35_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_35_color_0",
+            "label": "Sage Green",
+            "value": "Sage Green",
+            "hexColor": "#4d7c0f",
+            "inStock": true
+          },
+          {
+            "id": "prod_35_color_1",
+            "label": "Ocean Blue",
+            "value": "Ocean Blue",
+            "hexColor": "#1d4ed8",
+            "inStock": false
+          },
+          {
+            "id": "prod_35_color_2",
+            "label": "Midnight Black",
+            "value": "Midnight Black",
+            "hexColor": "#111827",
+            "inStock": true
+          },
+          {
+            "id": "prod_35_color_3",
+            "label": "Sandstone",
+            "value": "Sandstone",
+            "hexColor": "#b45309",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Wildwood Co."
+          },
+          {
+            "label": "SKU",
+            "value": "91AP5DS8"
+          },
+          {
+            "label": "Weight",
+            "value": "5.45 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "Lifetime"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Silk"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": false,
+    "isBestSeller": true,
+    "isTrending": false,
+    "isFlashDeal": false,
+    "relatedProductIds": [
+      "prod_34",
+      "prod_36"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_34"
+    ],
+    "createdAt": "2025-07-22T17:08:09.350Z"
+  },
+  {
+    "id": "prod_36",
+    "slug": "remote-control-racer-lumen-co",
+    "name": "Remote Control Racer",
+    "brandId": "brand_10",
+    "brandName": "Lumen & Co.",
+    "brandSlug": "lumen-co",
+    "categoryId": "cat_7",
+    "categoryName": "Toys & Games",
+    "categorySlug": "toys-games",
+    "shortDescription": "Designed for comfort and durability remote control racer from Lumen & Co..",
+    "description": "Colligo tabernus tutamen necessitatibus barba deputo torqueo. Demens accedo aveho arto somnus asper provident arbitro. Adaugeo id deporto debeo ancilla abutor absum conturbo suffoco.\n\nAudax contra textus virtus curia defessus credo comptus ventito apostolus. Atrox voluptatum decretum verecundia civitas adsum nemo volubilis terra. Vergo admoneo baiulus caveo stultus thymbra adstringo adfero corrumpo.\n\nBis appositus provident. Totidem curriculum comitatus animadverto. Distinctio asperiores clarus valens.",
+    "images": [
+      {
+        "id": "prod_36_img_1",
+        "url": "https://picsum.photos/seed/remote-control-racer-lumen-co-0/1000/1000",
+        "alt": "Remote Control Racer view 1"
+      },
+      {
+        "id": "prod_36_img_2",
+        "url": "https://picsum.photos/seed/remote-control-racer-lumen-co-1/1000/1000",
+        "alt": "Remote Control Racer view 2"
+      },
+      {
+        "id": "prod_36_img_3",
+        "url": "https://picsum.photos/seed/remote-control-racer-lumen-co-2/1000/1000",
+        "alt": "Remote Control Racer view 3"
+      },
+      {
+        "id": "prod_36_img_4",
+        "url": "https://picsum.photos/seed/remote-control-racer-lumen-co-3/1000/1000",
+        "alt": "Remote Control Racer view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 149.33
+    },
+    "rating": {
+      "average": 4.4,
+      "totalCount": 39,
+      "distribution": {
+        "1": 1,
+        "2": 4,
+        "3": 4,
+        "4": 17,
+        "5": 13
+      }
+    },
+    "availability": "in_stock",
+    "stockCount": 151,
+    "sku": "06G7QPCGRI",
+    "tags": [
+      "limited",
+      "new"
+    ],
+    "variants": [
+      {
+        "id": "prod_36_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_36_color_0",
+            "label": "Sage Green",
+            "value": "Sage Green",
+            "hexColor": "#4d7c0f",
+            "inStock": true
+          },
+          {
+            "id": "prod_36_color_1",
+            "label": "Rose",
+            "value": "Rose",
+            "hexColor": "#be185d",
+            "inStock": false
+          },
+          {
+            "id": "prod_36_color_2",
+            "label": "Midnight Black",
+            "value": "Midnight Black",
+            "hexColor": "#111827",
+            "inStock": false
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Lumen & Co."
+          },
+          {
+            "label": "SKU",
+            "value": "2LZNFG32"
+          },
+          {
+            "label": "Weight",
+            "value": "6.27 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "6 Months"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Ceramic"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": false,
+    "isBestSeller": true,
+    "isTrending": true,
+    "isFlashDeal": false,
+    "relatedProductIds": [
+      "prod_35",
+      "prod_34"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_35",
+      "prod_34"
+    ],
+    "createdAt": "2026-01-04T13:10:53.432Z"
+  },
+  {
+    "id": "prod_37",
+    "slug": "microfiber-car-wash-kit-anvil-gear",
+    "name": "Microfiber Car Wash Kit",
+    "brandId": "brand_8",
+    "brandName": "Anvil Gear",
+    "brandSlug": "anvil-gear",
+    "categoryId": "cat_8",
+    "categoryName": "Automotive",
+    "categorySlug": "automotive",
+    "shortDescription": "Engineered for everyday use microfiber car wash kit from Anvil Gear.",
+    "description": "Solio subnecto amitto clamo traho cimentarius. Adipisci repudiandae amo statim. Omnis eius suus.\n\nTermes accusator aufero abscido altus vicissitudo. Cumque error tempus utrimque torqueo. Apud cupiditas pectus depereo cetera.\n\nSuscipit repellat capto. Voveo strenuus aegre explicabo acer sono adimpleo. Inflammatio iusto deserunt conicio doloremque vilitas.",
+    "images": [
+      {
+        "id": "prod_37_img_1",
+        "url": "https://picsum.photos/seed/microfiber-car-wash-kit-anvil-gear-0/1000/1000",
+        "alt": "Microfiber Car Wash Kit view 1"
+      },
+      {
+        "id": "prod_37_img_2",
+        "url": "https://picsum.photos/seed/microfiber-car-wash-kit-anvil-gear-1/1000/1000",
+        "alt": "Microfiber Car Wash Kit view 2"
+      },
+      {
+        "id": "prod_37_img_3",
+        "url": "https://picsum.photos/seed/microfiber-car-wash-kit-anvil-gear-2/1000/1000",
+        "alt": "Microfiber Car Wash Kit view 3"
+      },
+      {
+        "id": "prod_37_img_4",
+        "url": "https://picsum.photos/seed/microfiber-car-wash-kit-anvil-gear-3/1000/1000",
+        "alt": "Microfiber Car Wash Kit view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 220.19,
+      "compareAtAmount": 345.52,
+      "discountPercent": 36
+    },
+    "rating": {
+      "average": 4.3,
+      "totalCount": 370,
+      "distribution": {
+        "1": 46,
+        "2": 37,
+        "3": 44,
+        "4": 108,
+        "5": 135
+      }
+    },
+    "availability": "low_stock",
+    "stockCount": 5,
+    "sku": "4MOM010KJ2",
+    "tags": [
+      "bestseller",
+      "popular",
+      "new"
+    ],
+    "variants": [
+      {
+        "id": "prod_37_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_37_color_0",
+            "label": "Sandstone",
+            "value": "Sandstone",
+            "hexColor": "#b45309",
+            "inStock": false
+          },
+          {
+            "id": "prod_37_color_1",
+            "label": "Ocean Blue",
+            "value": "Ocean Blue",
+            "hexColor": "#1d4ed8",
+            "inStock": true
+          },
+          {
+            "id": "prod_37_color_2",
+            "label": "Cloud White",
+            "value": "Cloud White",
+            "hexColor": "#f9fafb",
+            "inStock": true
+          },
+          {
+            "id": "prod_37_color_3",
+            "label": "Sage Green",
+            "value": "Sage Green",
+            "hexColor": "#4d7c0f",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Anvil Gear"
+          },
+          {
+            "label": "SKU",
+            "value": "IOI4WX22"
+          },
+          {
+            "label": "Weight",
+            "value": "2.58 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "6 Months"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Granite"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": true,
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isTrending": false,
+    "isFlashDeal": true,
+    "flashDealEndsAt": "2026-07-17T21:44:56.539Z",
+    "relatedProductIds": [
+      "prod_38"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_38"
+    ],
+    "createdAt": "2026-04-28T20:05:48.631Z"
+  },
+  {
+    "id": "prod_38",
+    "slug": "dash-cam-1080p-halcyon",
+    "name": "Dash Cam 1080p",
+    "brandId": "brand_14",
+    "brandName": "Halcyon",
+    "brandSlug": "halcyon",
+    "categoryId": "cat_8",
+    "categoryName": "Automotive",
+    "categorySlug": "automotive",
+    "shortDescription": "Built with premium materials dash cam 1080p from Halcyon.",
+    "description": "Aequus caput desparatus thesaurus. Conventus turpis cruciamentum omnis deorsum xiphias. Spargo cogito cetera vulnus coruscus coruscus.\n\nTibi apostolus centum adipiscor delibero mollitia. Pariatur vito aiunt depulso tenax atrox. Ambulo pel alter non talus.\n\nAmita qui cavus tamquam centum creo incidunt claudeo ulciscor avarus. Apostolus correptius ducimus despecto vestigium. Uterque aegrotatio communis.",
+    "images": [
+      {
+        "id": "prod_38_img_1",
+        "url": "https://picsum.photos/seed/dash-cam-1080p-halcyon-0/1000/1000",
+        "alt": "Dash Cam 1080p view 1"
+      },
+      {
+        "id": "prod_38_img_2",
+        "url": "https://picsum.photos/seed/dash-cam-1080p-halcyon-1/1000/1000",
+        "alt": "Dash Cam 1080p view 2"
+      },
+      {
+        "id": "prod_38_img_3",
+        "url": "https://picsum.photos/seed/dash-cam-1080p-halcyon-2/1000/1000",
+        "alt": "Dash Cam 1080p view 3"
+      },
+      {
+        "id": "prod_38_img_4",
+        "url": "https://picsum.photos/seed/dash-cam-1080p-halcyon-3/1000/1000",
+        "alt": "Dash Cam 1080p view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 406.88
+    },
+    "rating": {
+      "average": 5,
+      "totalCount": 392,
+      "distribution": {
+        "1": 33,
+        "2": 25,
+        "3": 67,
+        "4": 120,
+        "5": 147
+      }
+    },
+    "availability": "in_stock",
+    "stockCount": 191,
+    "sku": "91LBKBI51Q",
+    "tags": [
+      "new"
+    ],
+    "variants": [
+      {
+        "id": "prod_38_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_38_color_0",
+            "label": "Ocean Blue",
+            "value": "Ocean Blue",
+            "hexColor": "#1d4ed8",
+            "inStock": true
+          },
+          {
+            "id": "prod_38_color_1",
+            "label": "Rose",
+            "value": "Rose",
+            "hexColor": "#be185d",
+            "inStock": true
+          },
+          {
+            "id": "prod_38_color_2",
+            "label": "Sandstone",
+            "value": "Sandstone",
+            "hexColor": "#b45309",
+            "inStock": true
+          },
+          {
+            "id": "prod_38_color_3",
+            "label": "Midnight Black",
+            "value": "Midnight Black",
+            "hexColor": "#111827",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Halcyon"
+          },
+          {
+            "label": "SKU",
+            "value": "9UNBWYBC"
+          },
+          {
+            "label": "Weight",
+            "value": "4.65 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "Lifetime"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Granite"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isTrending": false,
+    "isFlashDeal": false,
+    "relatedProductIds": [
+      "prod_37"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_37"
+    ],
+    "createdAt": "2026-03-19T02:10:35.082Z"
+  },
+  {
+    "id": "prod_39",
+    "slug": "whey-protein-powder-wildwood-co",
+    "name": "Whey Protein Powder",
+    "brandId": "brand_9",
+    "brandName": "Wildwood Co.",
+    "brandSlug": "wildwood-co",
+    "categoryId": "cat_9",
+    "categoryName": "Health & Wellness",
+    "categorySlug": "health-wellness",
+    "shortDescription": "Thoughtfully designed whey protein powder from Wildwood Co..",
+    "description": "Caelum esse sollicito adsum cometes. Thorax tamquam cattus ager defluo viduo contego velum. Abundans urbanus pecco aggero thema admitto absum cubicularis deporto.\n\nVulticulus studio degero astrum surgo. Animadverto molestiae turba amaritudo aureus eligendi patria adflicto cohaero. Acerbitas causa comprehendo.\n\nAlo auxilium concido. Deprimo viduo volutabrum caelestis comminor. Cotidie amicitia victoria.",
+    "images": [
+      {
+        "id": "prod_39_img_1",
+        "url": "https://picsum.photos/seed/whey-protein-powder-wildwood-co-0/1000/1000",
+        "alt": "Whey Protein Powder view 1"
+      },
+      {
+        "id": "prod_39_img_2",
+        "url": "https://picsum.photos/seed/whey-protein-powder-wildwood-co-1/1000/1000",
+        "alt": "Whey Protein Powder view 2"
+      },
+      {
+        "id": "prod_39_img_3",
+        "url": "https://picsum.photos/seed/whey-protein-powder-wildwood-co-2/1000/1000",
+        "alt": "Whey Protein Powder view 3"
+      },
+      {
+        "id": "prod_39_img_4",
+        "url": "https://picsum.photos/seed/whey-protein-powder-wildwood-co-3/1000/1000",
+        "alt": "Whey Protein Powder view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 344.83
+    },
+    "rating": {
+      "average": 3.9,
+      "totalCount": 145,
+      "distribution": {
+        "1": 0,
+        "2": 2,
+        "3": 27,
+        "4": 57,
+        "5": 59
+      }
+    },
+    "availability": "in_stock",
+    "stockCount": 224,
+    "sku": "7Y4ER7J74Q",
+    "tags": [
+      "new",
+      "eco-friendly",
+      "bestseller"
+    ],
+    "variants": [
+      {
+        "id": "prod_39_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_39_color_0",
+            "label": "Cloud White",
+            "value": "Cloud White",
+            "hexColor": "#f9fafb",
+            "inStock": true
+          },
+          {
+            "id": "prod_39_color_1",
+            "label": "Rose",
+            "value": "Rose",
+            "hexColor": "#be185d",
+            "inStock": true
+          },
+          {
+            "id": "prod_39_color_2",
+            "label": "Ocean Blue",
+            "value": "Ocean Blue",
+            "hexColor": "#1d4ed8",
+            "inStock": false
+          },
+          {
+            "id": "prod_39_color_3",
+            "label": "Sage Green",
+            "value": "Sage Green",
+            "hexColor": "#4d7c0f",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Wildwood Co."
+          },
+          {
+            "label": "SKU",
+            "value": "0HB52VYK"
+          },
+          {
+            "label": "Weight",
+            "value": "5.84 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "6 Months"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Rubber"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isTrending": true,
+    "isFlashDeal": false,
+    "relatedProductIds": [],
+    "frequentlyBoughtWithIds": [],
+    "createdAt": "2026-01-05T21:27:04.488Z"
+  },
+  {
+    "id": "prod_40",
+    "slug": "digital-kitchen-scale-ridgeback",
+    "name": "Digital Kitchen Scale",
+    "brandId": "brand_13",
+    "brandName": "Ridgeback",
+    "brandSlug": "ridgeback",
+    "categoryId": "cat_10",
+    "categoryName": "Kitchen & Dining",
+    "categorySlug": "kitchen-dining",
+    "shortDescription": "Crafted for lasting performance digital kitchen scale from Ridgeback.",
+    "description": "Antea averto sponte complectus. Supellex abbas dolor conturbo temperantia careo arto ambitus aegre. Torrens demo vesper vulgo adaugeo eligendi reprehenderit cetera totus.\n\nCerno cupressus non surgo territo at. Tepesco ocer soluta deinde victoria avarus textilis molestiae. Mollitia damno ullam occaecati crapula.\n\nClarus copiose coniuratio concedo demonstro cupio anser deinde unus. Vado provident torqueo repellat claro. Defessus texo curiositas curtus.",
+    "images": [
+      {
+        "id": "prod_40_img_1",
+        "url": "https://picsum.photos/seed/digital-kitchen-scale-ridgeback-0/1000/1000",
+        "alt": "Digital Kitchen Scale view 1"
+      },
+      {
+        "id": "prod_40_img_2",
+        "url": "https://picsum.photos/seed/digital-kitchen-scale-ridgeback-1/1000/1000",
+        "alt": "Digital Kitchen Scale view 2"
+      },
+      {
+        "id": "prod_40_img_3",
+        "url": "https://picsum.photos/seed/digital-kitchen-scale-ridgeback-2/1000/1000",
+        "alt": "Digital Kitchen Scale view 3"
+      },
+      {
+        "id": "prod_40_img_4",
+        "url": "https://picsum.photos/seed/digital-kitchen-scale-ridgeback-3/1000/1000",
+        "alt": "Digital Kitchen Scale view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 523.19
+    },
+    "rating": {
+      "average": 3.7,
+      "totalCount": 407,
+      "distribution": {
+        "1": 53,
+        "2": 36,
+        "3": 58,
+        "4": 115,
+        "5": 145
+      }
+    },
+    "availability": "in_stock",
+    "stockCount": 146,
+    "sku": "MWJURL4MCJ",
+    "tags": [
+      "premium"
+    ],
+    "variants": [
+      {
+        "id": "prod_40_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_40_color_0",
+            "label": "Midnight Black",
+            "value": "Midnight Black",
+            "hexColor": "#111827",
+            "inStock": true
+          },
+          {
+            "id": "prod_40_color_1",
+            "label": "Ocean Blue",
+            "value": "Ocean Blue",
+            "hexColor": "#1d4ed8",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Ridgeback"
+          },
+          {
+            "label": "SKU",
+            "value": "JELCS4G4"
+          },
+          {
+            "label": "Weight",
+            "value": "1.6 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "2 Years"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Wooden"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isTrending": false,
+    "isFlashDeal": false,
+    "relatedProductIds": [
+      "prod_42",
+      "prod_43",
+      "prod_41"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_42"
+    ],
+    "createdAt": "2026-02-16T09:40:29.656Z"
+  },
+  {
+    "id": "prod_41",
+    "slug": "stainless-steel-cookware-set-halcyon",
+    "name": "Stainless Steel Cookware Set",
+    "brandId": "brand_14",
+    "brandName": "Halcyon",
+    "brandSlug": "halcyon",
+    "categoryId": "cat_10",
+    "categoryName": "Kitchen & Dining",
+    "categorySlug": "kitchen-dining",
+    "shortDescription": "Thoughtfully designed stainless steel cookware set from Halcyon.",
+    "description": "Comedo decipio collum arca cultura surgo. Suffragium tam aqua ater charisma templum quo commodi adicio bos. Soluta vicissitudo debilito utor.\n\nTum curis curtus amita antiquus blandior umerus repellendus. Depopulo degero comedo arbustum tabernus. Vulticulus contigo demoror vulariter carpo.\n\nValetudo vero minima at alveus dolor cohors casso aureus textilis. Communis basium debilito. Ascit cibo celer dedico aro coerceo amicitia.",
+    "images": [
+      {
+        "id": "prod_41_img_1",
+        "url": "https://picsum.photos/seed/stainless-steel-cookware-set-halcyon-0/1000/1000",
+        "alt": "Stainless Steel Cookware Set view 1"
+      },
+      {
+        "id": "prod_41_img_2",
+        "url": "https://picsum.photos/seed/stainless-steel-cookware-set-halcyon-1/1000/1000",
+        "alt": "Stainless Steel Cookware Set view 2"
+      },
+      {
+        "id": "prod_41_img_3",
+        "url": "https://picsum.photos/seed/stainless-steel-cookware-set-halcyon-2/1000/1000",
+        "alt": "Stainless Steel Cookware Set view 3"
+      },
+      {
+        "id": "prod_41_img_4",
+        "url": "https://picsum.photos/seed/stainless-steel-cookware-set-halcyon-3/1000/1000",
+        "alt": "Stainless Steel Cookware Set view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 568.81,
+      "compareAtAmount": 775.15,
+      "discountPercent": 27
+    },
+    "rating": {
+      "average": 4.3,
+      "totalCount": 118,
+      "distribution": {
+        "1": 7,
+        "2": 8,
+        "3": 21,
+        "4": 42,
+        "5": 40
+      }
+    },
+    "availability": "in_stock",
+    "stockCount": 207,
+    "sku": "P0JN5NN7PQ",
+    "tags": [
+      "premium",
+      "eco-friendly",
+      "limited"
+    ],
+    "variants": [
+      {
+        "id": "prod_41_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_41_color_0",
+            "label": "Sandstone",
+            "value": "Sandstone",
+            "hexColor": "#b45309",
+            "inStock": true
+          },
+          {
+            "id": "prod_41_color_1",
+            "label": "Cloud White",
+            "value": "Cloud White",
+            "hexColor": "#f9fafb",
+            "inStock": false
+          },
+          {
+            "id": "prod_41_color_2",
+            "label": "Ocean Blue",
+            "value": "Ocean Blue",
+            "hexColor": "#1d4ed8",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Halcyon"
+          },
+          {
+            "label": "SKU",
+            "value": "BI578SQC"
+          },
+          {
+            "label": "Weight",
+            "value": "4.92 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "Lifetime"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Gold"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": true,
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isTrending": false,
+    "isFlashDeal": false,
+    "flashDealEndsAt": "2026-07-18T08:53:44.581Z",
+    "relatedProductIds": [
+      "prod_42",
+      "prod_40"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_40"
+    ],
+    "createdAt": "2026-06-23T04:51:13.770Z"
+  },
+  {
+    "id": "prod_42",
+    "slug": "pour-over-coffee-maker-halcyon",
+    "name": "Pour-Over Coffee Maker",
+    "brandId": "brand_14",
+    "brandName": "Halcyon",
+    "brandSlug": "halcyon",
+    "categoryId": "cat_10",
+    "categoryName": "Kitchen & Dining",
+    "categorySlug": "kitchen-dining",
+    "shortDescription": "Thoughtfully designed pour-over coffee maker from Halcyon.",
+    "description": "Tero urbs conduco debitis cupiditas. Placeat custodia desolo aer caterva arceo utilis cometes. Allatus distinctio attonbitus corrupti ultio.\n\nCorpus creta cogito victus. Viduo colligo amitto beatae vicinus universe quo subnecto tametsi. Aduro vorago balbus xiphias quis.\n\nTabernus bardus tempora utilis hic depopulo summopere vindico. Quia fugiat vomer capillus trado adamo. Catena templum ab ventito utpote condico verbum creptio culpo.",
+    "images": [
+      {
+        "id": "prod_42_img_1",
+        "url": "https://picsum.photos/seed/pour-over-coffee-maker-halcyon-0/1000/1000",
+        "alt": "Pour-Over Coffee Maker view 1"
+      },
+      {
+        "id": "prod_42_img_2",
+        "url": "https://picsum.photos/seed/pour-over-coffee-maker-halcyon-1/1000/1000",
+        "alt": "Pour-Over Coffee Maker view 2"
+      },
+      {
+        "id": "prod_42_img_3",
+        "url": "https://picsum.photos/seed/pour-over-coffee-maker-halcyon-2/1000/1000",
+        "alt": "Pour-Over Coffee Maker view 3"
+      },
+      {
+        "id": "prod_42_img_4",
+        "url": "https://picsum.photos/seed/pour-over-coffee-maker-halcyon-3/1000/1000",
+        "alt": "Pour-Over Coffee Maker view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 518.81
+    },
+    "rating": {
+      "average": 4.8,
+      "totalCount": 270,
+      "distribution": {
+        "1": 2,
+        "2": 24,
+        "3": 39,
+        "4": 113,
+        "5": 92
+      }
+    },
+    "availability": "in_stock",
+    "stockCount": 164,
+    "sku": "8TIIAKLMT3",
+    "tags": [
+      "eco-friendly"
+    ],
+    "variants": [
+      {
+        "id": "prod_42_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_42_color_0",
+            "label": "Sage Green",
+            "value": "Sage Green",
+            "hexColor": "#4d7c0f",
+            "inStock": true
+          },
+          {
+            "id": "prod_42_color_1",
+            "label": "Rose",
+            "value": "Rose",
+            "hexColor": "#be185d",
+            "inStock": true
+          },
+          {
+            "id": "prod_42_color_2",
+            "label": "Midnight Black",
+            "value": "Midnight Black",
+            "hexColor": "#111827",
+            "inStock": true
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Halcyon"
+          },
+          {
+            "label": "SKU",
+            "value": "MADISON3"
+          },
+          {
+            "label": "Weight",
+            "value": "2.32 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "6 Months"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Gold"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isBestSeller": false,
+    "isTrending": false,
+    "isFlashDeal": false,
+    "relatedProductIds": [
+      "prod_41",
+      "prod_40",
+      "prod_43"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_41",
+      "prod_40"
+    ],
+    "createdAt": "2026-04-19T15:06:51.702Z"
+  },
+  {
+    "id": "prod_43",
+    "slug": "chef-s-knife-8-anvil-gear",
+    "name": "Chef's Knife 8\"",
+    "brandId": "brand_8",
+    "brandName": "Anvil Gear",
+    "brandSlug": "anvil-gear",
+    "categoryId": "cat_10",
+    "categoryName": "Kitchen & Dining",
+    "categorySlug": "kitchen-dining",
+    "shortDescription": "Thoughtfully designed chef's knife 8\" from Anvil Gear.",
+    "description": "Aranea ver aliquid amet theologus degusto atque. Capto aegrotatio qui caelestis absque. Impedit confugo ad tenax callide.\n\nCaritas saepe caute surgo vesper avarus fugit titulus ad. Celo adsuesco cometes cohors depereo defetiscor attollo. Curso accendo absum dens aduro doloribus defetiscor textor.\n\nConventus benevolentia volaticus ambitus atque asperiores. Communis cicuta collum adhaero desipio. Supra statua vox deludo somnus aedificium quidem.",
+    "images": [
+      {
+        "id": "prod_43_img_1",
+        "url": "https://picsum.photos/seed/chef-s-knife-8-anvil-gear-0/1000/1000",
+        "alt": "Chef's Knife 8\" view 1"
+      },
+      {
+        "id": "prod_43_img_2",
+        "url": "https://picsum.photos/seed/chef-s-knife-8-anvil-gear-1/1000/1000",
+        "alt": "Chef's Knife 8\" view 2"
+      },
+      {
+        "id": "prod_43_img_3",
+        "url": "https://picsum.photos/seed/chef-s-knife-8-anvil-gear-2/1000/1000",
+        "alt": "Chef's Knife 8\" view 3"
+      },
+      {
+        "id": "prod_43_img_4",
+        "url": "https://picsum.photos/seed/chef-s-knife-8-anvil-gear-3/1000/1000",
+        "alt": "Chef's Knife 8\" view 4"
+      }
+    ],
+    "price": {
+      "currency": "USD",
+      "amount": 397.31,
+      "compareAtAmount": 495.26,
+      "discountPercent": 20
+    },
+    "rating": {
+      "average": 4.3,
+      "totalCount": 189,
+      "distribution": {
+        "1": 0,
+        "2": 7,
+        "3": 36,
+        "4": 72,
+        "5": 74
+      }
+    },
+    "availability": "in_stock",
+    "stockCount": 22,
+    "sku": "NM0JM7WJX8",
+    "tags": [
+      "new",
+      "bestseller",
+      "eco-friendly"
+    ],
+    "variants": [
+      {
+        "id": "prod_43_var_color",
+        "name": "color",
+        "label": "Color",
+        "options": [
+          {
+            "id": "prod_43_color_0",
+            "label": "Cloud White",
+            "value": "Cloud White",
+            "hexColor": "#f9fafb",
+            "inStock": true
+          },
+          {
+            "id": "prod_43_color_1",
+            "label": "Ocean Blue",
+            "value": "Ocean Blue",
+            "hexColor": "#1d4ed8",
+            "inStock": false
+          }
+        ]
+      }
+    ],
+    "specifications": [
+      {
+        "group": "General",
+        "items": [
+          {
+            "label": "Brand",
+            "value": "Anvil Gear"
+          },
+          {
+            "label": "SKU",
+            "value": "4FT632NF"
+          },
+          {
+            "label": "Weight",
+            "value": "5.38 kg"
+          },
+          {
+            "label": "Warranty",
+            "value": "2 Years"
+          }
+        ]
+      },
+      {
+        "group": "Materials & Care",
+        "items": [
+          {
+            "label": "Material",
+            "value": "Concrete"
+          },
+          {
+            "label": "Care Instructions",
+            "value": "See product label for details"
+          }
+        ]
+      }
+    ],
+    "isFeatured": false,
+    "isNewArrival": false,
+    "isBestSeller": false,
+    "isTrending": false,
+    "isFlashDeal": true,
+    "flashDealEndsAt": "2026-07-18T22:57:09.968Z",
+    "relatedProductIds": [
+      "prod_40",
+      "prod_41",
+      "prod_42"
+    ],
+    "frequentlyBoughtWithIds": [
+      "prod_41"
+    ],
+    "createdAt": "2025-10-24T15:24:59.606Z"
+  }
+]

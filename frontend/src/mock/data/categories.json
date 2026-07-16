@@ -1,0 +1,102 @@
+[
+  {
+    "id": "cat_1",
+    "name": "Electronics",
+    "slug": "electronics",
+    "imageUrl": "https://picsum.photos/seed/category-electronics/640/420",
+    "description": "Phones, laptops, audio, and smart devices.",
+    "parentId": null,
+    "productCount": 8,
+    "isFeatured": true
+  },
+  {
+    "id": "cat_2",
+    "name": "Fashion",
+    "slug": "fashion",
+    "imageUrl": "https://picsum.photos/seed/category-fashion/640/420",
+    "description": "Apparel, footwear, and accessories for every season.",
+    "parentId": null,
+    "productCount": 7,
+    "isFeatured": true
+  },
+  {
+    "id": "cat_3",
+    "name": "Home & Living",
+    "slug": "home-living",
+    "imageUrl": "https://picsum.photos/seed/category-home-living/640/420",
+    "description": "Furniture, decor, and everyday essentials.",
+    "parentId": null,
+    "productCount": 6,
+    "isFeatured": true
+  },
+  {
+    "id": "cat_4",
+    "name": "Beauty & Personal Care",
+    "slug": "beauty-personal-care",
+    "imageUrl": "https://picsum.photos/seed/category-beauty-personal-care/640/420",
+    "description": "Skincare, haircare, and grooming.",
+    "parentId": null,
+    "productCount": 4,
+    "isFeatured": true
+  },
+  {
+    "id": "cat_5",
+    "name": "Sports & Outdoors",
+    "slug": "sports-outdoors",
+    "imageUrl": "https://picsum.photos/seed/category-sports-outdoors/640/420",
+    "description": "Gear for training, hiking, and recreation.",
+    "parentId": null,
+    "productCount": 5,
+    "isFeatured": true
+  },
+  {
+    "id": "cat_6",
+    "name": "Books & Stationery",
+    "slug": "books-stationery",
+    "imageUrl": "https://picsum.photos/seed/category-books-stationery/640/420",
+    "description": "Fiction, non-fiction, journals, and office supplies.",
+    "parentId": null,
+    "productCount": 3,
+    "isFeatured": true
+  },
+  {
+    "id": "cat_7",
+    "name": "Toys & Games",
+    "slug": "toys-games",
+    "imageUrl": "https://picsum.photos/seed/category-toys-games/640/420",
+    "description": "Games and toys for every age group.",
+    "parentId": null,
+    "productCount": 3,
+    "isFeatured": false
+  },
+  {
+    "id": "cat_8",
+    "name": "Automotive",
+    "slug": "automotive",
+    "imageUrl": "https://picsum.photos/seed/category-automotive/640/420",
+    "description": "Accessories and tools for your vehicle.",
+    "parentId": null,
+    "productCount": 2,
+    "isFeatured": false
+  },
+  {
+    "id": "cat_9",
+    "name": "Health & Wellness",
+    "slug": "health-wellness",
+    "imageUrl": "https://picsum.photos/seed/category-health-wellness/640/420",
+    "description": "Supplements, fitness, and self-care.",
+    "parentId": null,
+    "productCount": 1,
+    "isFeatured": false
+  },
+  {
+    "id": "cat_10",
+    "name": "Kitchen & Dining",
+    "slug": "kitchen-dining",
+    "imageUrl": "https://picsum.photos/seed/category-kitchen-dining/640/420",
+    "description": "Cookware, appliances, and tableware.",
+    "parentId": null,
+    "productCount": 4,
+    "isFeatured": false
+  }
+]
